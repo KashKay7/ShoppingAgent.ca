@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ShoppingAgent</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An AI shopping assistant that finds the best prices across the internet." />
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #fafafa;
+      color: #111;
+      margin: 0;
+    }
+
+    /* ---------- Layout: sidebar + main ---------- */
+    .layout {
+      display: grid;
+      grid-template-columns: 340px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      background: #fff;
+      border-right: 1px solid #e5e5e5;
+      padding: 24px 20px;
+      overflow-y: auto;
+      max-height: 100vh;
+      position: sticky;
+      top: 0;
+    }
+
+    .main {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 32px 64px;
+      gap: 48px;
+    }
+
+    /* ---------- New Finds ---------- */
+    .finds {
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .finds-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-bottom: 16px;
+    }
+
+    .finds h2 { font-size: 1.5rem; margin: 0; }
+    .finds .updated { color: #555; font-size: 0.9rem; margin: 0; }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filters button {
+      padding: 8px 14px;
+      font: inherit;
+      font-size: 0.9rem;
+      border: 1px solid #ccc;
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      cursor: pointer;
+    }
+
+    .filters button[aria-pressed="true"] {
+      background: #111;
+      border-color: #111;
+      color: #fff;
+    }
+
+    .filters button:focus-visible,
+    .find a:focus-visible {
+      outline: 3px solid #1a5fd0;
+      outline-offset: 2px;
+    }
+
+    .finds-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .find {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .find a {
+      color: inherit;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .find img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      background: #f2f2f2;
+    }
+
+    .find .info {
+      padding: 10px 12px 12px;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+      overflow-wrap: anywhere;
+    }
+
+    .find .store { color: #555; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .find .brand { font-weight: 600; }
+    .find .price { font-weight: 600; margin-top: 4px; }
+
+    .find .why {
+      margin: 8px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .find .why li {
+      background: #eef5ee;
+      color: #1d4d1d;
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 0.75rem;
+    }
+
+    .container {
+      max-width: 640px;
+      width: 100%;
+      text-align: center;
+    }
+
+    /* Phones / small screens: wardrobe stacks above the main content */
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      .sidebar {
+        position: static;
+        max-height: none;
+        border-right: none;
+        border-bottom: 1px solid #e5e5e5;
+      }
+    }
+
+    /* ---------- Main content (unchanged look) ---------- */
+    h1 {
+      font-size: clamp(1.8rem, 7vw, 2.6rem);
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .status {
+      font-weight: 600;
+      margin-top: 1.8rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 14px 26px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      background: #111;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    /* ---------- My Wardrobe ---------- */
+    .sidebar h2 {
+      font-size: 1.25rem;
+      margin: 0 0 4px;
+    }
+
+    .count {
+      color: #555;
+      font-size: 0.9rem;
+      margin: 0 0 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .card {
+      background: #fafafa;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .card button {
+      all: unset;
+      display: block;
+      width: 100%;
+      cursor: pointer;
+    }
+
+    .card button:focus-visible {
+      outline: 3px solid #1a5fd0;
+      outline-offset: 2px;
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      background: #eee;
+    }
+
+    .card .meta {
+      padding: 8px 10px 10px;
+      font-size: 0.8rem;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+
+    .card .brand { font-weight: 600; }
+    .card .type  { color: #555; }
+
+    .message {
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    /* ---------- Item detail popup ---------- */
+    dialog {
+      border: none;
+      border-radius: 14px;
+      padding: 0;
+      max-width: 420px;
+      width: calc(100% - 32px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+
+    dialog img {
+      display: block;
+      width: 100%;
+      max-height: 60vh;
+      object-fit: contain;
+      background: #f2f2f2;
+    }
+
+    .detail { padding: 16px 20px 20px; }
+    .detail h3 { margin: 0 0 4px; }
+    .detail p { margin: 0 0 12px; color: #444; }
+
+    .detail dl {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 4px 12px;
+      font-size: 0.9rem;
+      margin: 0 0 16px;
+    }
+
+    .detail dt { color: #555; }
+    .detail dd { margin: 0; }
+
+    .close {
+      padding: 10px 18px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+      background: #111;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .close:focus-visible {
+      outline: 3px solid #1a5fd0;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- ===== My Wardrobe sidebar ===== -->
+    <aside class="sidebar" aria-labelledby="wardrobe-heading">
+      <h2 id="wardrobe-heading">My Wardrobe</h2>
+      <p class="count" id="wardrobe-count" aria-live="polite">Loading…</p>
+      <ul class="grid" id="wardrobe-grid"></ul>
+    </aside>
+
+    <!-- ===== Main content ===== -->
+    <main class="main">
+      <div class="container">
+        <h1>ShoppingAgent</h1>
+
+        <!-- ⬇️ This line is critical — do not remove it -->
+        <script async src="https://cse.google.com/cse.js?cx=f1d470f4193254a79"></script>
+
+        <gcse:searchbox-only
+          siteSearch="www.holtrenfrew.com/en/h/Mens"
+          siteSearchStyle="ONLY_INCLUDE">
+        </gcse:searchbox-only>
+
+        <gcse:searchresults-only
+          siteSearch="www.holtrenfrew.com/en/h/Mens"
+          siteSearchStyle="ONLY_INCLUDE">
+        </gcse:searchresults-only>
+
+        <p class="status">Stealth mode 🥷</p>
+
+        <a
+          class="cta"
+          href="mailto:kashkay92@gmail.com?subject=ShoppingAgent%20Interest"
+        >
+          Join the waitlist
+        </a>
+      </div>
+
+      <!-- ===== New Finds (refreshed daily from database/products.json) ===== -->
+      <section class="finds" aria-labelledby="finds-heading">
+        <div class="finds-header">
+          <h2 id="finds-heading">New Finds for You</h2>
+          <p class="updated" id="finds-updated" aria-live="polite">Loading…</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter by store" id="finds-filters"></div>
+        <ul class="finds-grid" id="finds-grid"></ul>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== Item detail popup ===== -->
+  <dialog id="item-dialog" aria-labelledby="item-title">
+    <img id="item-img" src="" alt="" />
+    <div class="detail">
+      <h3 id="item-title"></h3>
+      <p id="item-desc"></p>
+      <dl id="item-fields"></dl>
+      <button class="close" id="item-close" type="button">Close</button>
+    </div>
+  </dialog>
+
+  <script>
+    // Reads database/wardrobe.jsonl (one JSON item per line) and shows each item in the sidebar.
+    const DATA_URL = "database/wardrobe.jsonl";
+    const IMG_BASE = "database/";   // file_name in the JSON is relative to the database folder
+
+    const grid   = document.getElementById("wardrobe-grid");
+    const count  = document.getElementById("wardrobe-count");
+    const dialog = document.getElementById("item-dialog");
+
+    const text = (v) => Array.isArray(v) ? (v.length ? v.join(", ") : "—") : (v ?? "—");
+    const title = (item) => [item.brand, item.subcategory].filter(Boolean).join(" · ");
+
+    function showItem(item) {
+      const img = document.getElementById("item-img");
+      img.src = IMG_BASE + item.file_name;
+      img.alt = item.description || title(item);
+      document.getElementById("item-title").textContent = title(item);
+      document.getElementById("item-desc").textContent = item.description || "";
+
+      const fields = [
+        ["Size", item.size], ["Fit", item.fit], ["Colour", item.color_primary],
+        ["Also", item.color_secondary], ["Pattern", item.pattern], ["Material", item.material],
+        ["Sleeves", item.sleeve_length], ["Season", item.season], ["Style", item.formality],
+      ];
+      const dl = document.getElementById("item-fields");
+      dl.replaceChildren();
+      for (const [label, value] of fields) {
+        const dt = document.createElement("dt"); dt.textContent = label;
+        const dd = document.createElement("dd"); dd.textContent = text(value);
+        dl.append(dt, dd);
+      }
+      dialog.showModal();
+    }
+
+    document.getElementById("item-close").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+
+    async function loadWardrobe() {
+      try {
+        const res = await fetch(DATA_URL, { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const items = (await res.text())
+          .split("\n")
+          .filter((line) => line.trim())
+          .map((line) => JSON.parse(line));
+
+        count.textContent = items.length + (items.length === 1 ? " item" : " items");
+
+        for (const item of items) {
+          const li = document.createElement("li");
+          li.className = "card";
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.setAttribute("aria-label", "View details: " + (item.description || title(item)));
+          btn.addEventListener("click", () => showItem(item));
+
+          const img = document.createElement("img");
+          img.src = IMG_BASE + item.file_name;
+          img.alt = "";            // the button's label already describes the item
+          img.loading = "lazy";
+
+          const meta = document.createElement("div");
+          meta.className = "meta";
+          const brand = document.createElement("div");
+          brand.className = "brand";
+          brand.textContent = [item.brand, item.size].filter(Boolean).join(" · ");
+          const type = document.createElement("div");
+          type.className = "type";
+          type.textContent = [item.color_primary, item.subcategory].filter(Boolean).join(" ");
+          meta.append(brand, type);
+
+          btn.append(img, meta);
+          li.append(btn);
+          grid.append(li);
+        }
+      } catch (err) {
+        count.textContent = "";
+        const msg = document.createElement("p");
+        msg.className = "message";
+        msg.textContent = "Couldn't load your wardrobe (" + err.message + ").";
+        grid.replaceWith(msg);
+      }
+    }
+
+    loadWardrobe();
+
+    // ---------- New Finds ----------
+    const FINDS_URL = "database/products.json";
+    const findsGrid = document.getElementById("finds-grid");
+    const findsUpdated = document.getElementById("finds-updated");
+    const filters = document.getElementById("finds-filters");
+    const money = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
+    const isHttps = (u) => typeof u === "string" && u.startsWith("https://");
+
+    function renderFinds(products, store) {
+      findsGrid.replaceChildren();
+      const shown = store === "All" ? products : products.filter((p) => p.store === store);
+      for (const p of shown) {
+        if (!isHttps(p.url)) continue;
+        const li = document.createElement("li");
+        li.className = "find";
+
+        const a = document.createElement("a");
+        a.href = p.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.setAttribute("aria-label",
+          [p.brand, p.name, p.price != null ? money.format(p.price) : "", "at " + p.store, "(opens in new tab)"]
+            .filter(Boolean).join(", "));
+
+        const img = document.createElement("img");
+        if (isHttps(p.image)) img.src = p.image;
+        img.alt = "";
+        img.loading = "lazy";
+        img.referrerPolicy = "no-referrer";
+
+        const info = document.createElement("div");
+        info.className = "info";
+        const line = (cls, txt) => { const d = document.createElement("div"); d.className = cls; d.textContent = txt; return d; };
+        info.append(
+          line("store", p.store),
+          line("brand", p.brand || ""),
+          line("name", p.name),
+          line("price", p.price != null ? money.format(p.price) : "See price"),
+        );
+
+        const reasons = (p.match && p.match.reasons) || [];
+        if (reasons.length) {
+          const ul = document.createElement("ul");
+          ul.className = "why";
+          ul.setAttribute("aria-label", "Why it matches");
+          for (const r of reasons) { const li2 = document.createElement("li"); li2.textContent = r; ul.append(li2); }
+          info.append(ul);
+        }
+
+        a.append(img, info);
+        li.append(a);
+        findsGrid.append(li);
+      }
+    }
+
+    async function loadFinds() {
+      try {
+        const res = await fetch(FINDS_URL, { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        const products = data.products || [];
+
+        const when = data.updated ? new Date(data.updated).toLocaleString("en-CA", { dateStyle: "medium", timeStyle: "short" }) : "";
+        findsUpdated.textContent = products.length + " items" + (when ? " · updated " + when : "");
+
+        const stores = ["All", ...new Set(products.map((p) => p.store))];
+        for (const s of stores) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.textContent = s;
+          b.setAttribute("aria-pressed", s === "All" ? "true" : "false");
+          b.addEventListener("click", () => {
+            for (const other of filters.children) other.setAttribute("aria-pressed", "false");
+            b.setAttribute("aria-pressed", "true");
+            renderFinds(products, s);
+          });
+          filters.append(b);
+        }
+        renderFinds(products, "All");
+      } catch (err) {
+        findsUpdated.textContent = "Couldn't load new finds (" + err.message + ").";
+      }
+    }
+
+    loadFinds();
+  </script>
+</body>
+</html>

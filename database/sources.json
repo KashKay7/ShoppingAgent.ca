@@ -1,0 +1,31 @@
+{
+  "keep_days": 14,
+  "stores": [
+    {
+      "name": "Kotn",
+      "type": "shopify",
+      "url": "https://kotn.com/collections/mens/products.json?limit=100",
+      "product_base": "https://kotn.com/products/",
+      "currency": "CAD",
+      "max_items": 30
+    },
+    {
+      "name": "SSENSE",
+      "type": "jsonld_listing",
+      "urls": [
+        "https://www.ssense.com/en-ca/men/shirts"
+      ],
+      "max_items": 30
+    },
+    {
+      "name": "Harry Rosen",
+      "type": "harryrosen",
+      "urls": [
+        "https://www.harryrosen.com/en/shop/casual-shirts",
+        "https://www.harryrosen.com/en/shop/sport-shirts"
+      ],
+      "max_items": 30,
+      "max_new_details_per_run": 30
+    }
+  ]
+}

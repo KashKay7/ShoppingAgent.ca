@@ -1,0 +1,2292 @@
+{
+ "updated": "2026-12-25T02:45:13+00:00",
+ "stores": {
+  "Kotn": {
+   "ok": true,
+   "count": 30
+  },
+  "SSENSE": {
+   "ok": true,
+   "count": 30
+  },
+  "Harry Rosen": {
+   "ok": true,
+   "count": 30
+  }
+ },
+ "products": [
+  {
+   "id": "Harry Rosen:20199368040",
+   "store": "Harry Rosen",
+   "brand": "Represent",
+   "name": "Reversible Resent Plaid Shirt",
+   "price": 137.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/represent-reversible-resent-plaid-shirt-20199368040",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20199368040?w=600",
+   "colors": [
+    "Dark Green"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "L",
+    "XL",
+    "S"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (green)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185534047",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "Devon Plaid OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-devon-plaid-ooohcotton-shirt-20185534047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185534047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "3XL",
+    "M",
+    "S",
+    "XL",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189439040",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Solid Flannel Shirt",
+   "price": 220.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-solid-flannel-shirt-20189439040",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189439040?w=600",
+   "colors": [
+    "Dark Green"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "3XL",
+    "M",
+    "S",
+    "4XL",
+    "XL",
+    "XXL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (green)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189557046",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Stretch Denim Shirt",
+   "price": 246.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-stretch-denim-shirt-20189557046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189557046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XS",
+    "XL",
+    "S",
+    "L",
+    "M",
+    "XXL",
+    "3XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your J.Crew denim popover shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20193572047",
+   "store": "Harry Rosen",
+   "brand": "Champlain",
+   "name": "Plaid Brushed Flannel Shirt",
+   "price": 185.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/champlain-plaid-brushed-flannel-shirt-20193572047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20193572047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "XXL",
+    "XL",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185523035",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "James Plaid OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-james-plaid-ooohcotton-shirt-20185523035",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185523035?w=600",
+   "colors": [
+    "Light Green"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "3XL",
+    "XL",
+    "XXL",
+    "M",
+    "L",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (green)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189561046",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Block Check Flannel Shirt",
+   "price": 330.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-block-check-flannel-shirt-20189561046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189561046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XL",
+    "L",
+    "4XL",
+    "XXL",
+    "XS",
+    "3XL",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20197555047",
+   "store": "Harry Rosen",
+   "brand": null,
+   "name": "Polo Ralph Lauren Classic-Fit Plaid Brushed Oxford Shirt",
+   "price": null,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-classic-fit-plaid-brushed-oxford-shirt-20197555047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20197555047?w=600",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your J.Crew polo shirt",
+     "Like your BDG flannel shirt"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222328525168",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Varsity Polo Sweater in Cardamom/Birch",
+   "price": 99.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-varsity-polo-sweater-in-cardamom-birch",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_VARSITY_POLO_SWEATER_CARDAMOM_BIRCH_03.jpg?v=1793817597",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your J.Crew polo shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15456374292848",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Midweight Longsleeve Polo in Mahogany/Dark Slate/Charcoal/Storm Stripe",
+   "price": 49.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-midweight-longsleeve-polo-in-mahogany-dark-slate-charcoal-storm-stripe",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_MIDWEIGHT_LONGSLEEVE_POLO_MAHONGANY_DARK_SLATE_CHARCOAL_STORM_STRIPE_02.jpg?v=1793815777",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your J.Crew polo shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15456373145968",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Midweight Longsleeve Polo in Dark Slate/Birch/Tawny Port/Charcoal Stripe",
+   "price": 75.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-midweight-longsleeve-polo-in-dark-slate-birch-tawny-port-charcoal-stripe",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_MIDWEIGHT_LONGSLEEVE_POLO_DARK_SLATE_BIRCH_TAWNY_PORT_CHARCOAL_STRIPE_02_fc0cdb86-b444-44f2-9f01-a51cd4a664af.jpg?v=1793815134",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your J.Crew polo shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206663946608",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Patchwork Shirt in Gypsum/Black Plaid",
+   "price": 109.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-patchwork-shirt-in-gypsum-black-plaid",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_PATCHWORK_SHIRT_GYPSUM_BLACK_PLAID_02.jpg?v=1791491582",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206663913840",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Patchwork Shirt in Carmine/Mahogany Plaid",
+   "price": 109.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-patchwork-shirt-in-carmine-mahogany-plaid",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_PATCHWORK_SHIRT_CARMINE_MAHOGANY_PLAID_02.jpg?v=1791491493",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206670991728",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Shadow Plaid Shirt in Persimmon Plaid",
+   "price": 109.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-shadow-plaid-shirt-in-persimmon-plaid",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_SHADOW_PLAID_SHIRT_PERSIMMON_PLAID_02_a30b6023-5d2a-434e-83fd-293c29512aa3.jpg?v=1789762905",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:519102671",
+   "store": "SSENSE",
+   "brand": "visvim",
+   "name": "Blue Social Sculpture Denim Shirt",
+   "price": 1335.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/visvim/blue-social-sculpture-denim-shirt/519102671",
+   "image": "https://img.ssensemedia.com/images/262487M186001_1/visvim-blue-social-sculpture-denim-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your J.Crew denim popover shirt",
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:19646821",
+   "store": "SSENSE",
+   "brand": "Dunst",
+   "name": "Brown & Blue Quilted Flannel Shirt",
+   "price": 315.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/dunst/brown-and-blue-quilted-flannel-shirt/19646821",
+   "image": "https://img.ssensemedia.com/images/262965M192001_1/dunst-brown-and-blue-quilted-flannel-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189578066",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Houndstooth Check Flannel Shirt",
+   "price": 295.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-houndstooth-check-flannel-shirt-20189578066",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189578066?w=600",
+   "colors": [
+    "Light Brown"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "M",
+    "3XL",
+    "XS",
+    "4XL",
+    "XXL",
+    "S",
+    "XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189569074",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Plaid Check Flannel Shirt",
+   "price": 330.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-plaid-check-flannel-shirt-20189569074",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189569074?w=600",
+   "colors": [
+    "Dark Grey"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XS",
+    "4XL",
+    "XXL",
+    "S",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20191964046",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Classic-Fit Plaid Flannel Shirt",
+   "price": 170.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-classic-fit-plaid-flannel-shirt-20191964046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191964046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20197549038",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Classic-Fit Plaid Brushed Flannel Shirt",
+   "price": 147.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-classic-fit-plaid-brushed-flannel-shirt-20197549038",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20197549038?w=600",
+   "colors": [
+    "Olive"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Your size in stock (M)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15190002368880",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Rahil Denim in Dark Grey Wash",
+   "price": 158.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-rahil-denim-in-dark-grey-wash",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RAHIL_DENIM_DARK_GREY_WASH_01.jpg?v=1790963285",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "34",
+    "36"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Like your J.Crew denim popover shirt"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222331015536",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Garment Dyed Rib Crewneck in Steel Blue",
+   "price": 168.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-garment-dyed-rib-crewneck-in-steel-blue",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_GARMENT_DYED_RIB_CREWNECK_STEEL_BLUE_02.jpg?v=1796747841",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15564732498288",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Garment Dyed Rib Full Zip Sweater in Steel Blue",
+   "price": 188.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-garment-dyed-rib-full-zip-sweater-in-steel-blue",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_GARMENT_DYED_RIB_FULL_ZIP_SWEATER_STEEL_BLUE_02.jpg?v=1796679123",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206675153264",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Sukun Fuzzy Sweater in Cobalt Blue/Heather Grey",
+   "price": 129.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-sukun-fuzzy-sweater-in-cobalt-blue-heather-grey",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_SUKUN_FUZZY_SWEATER_COBALT_BLUE_02.jpg?v=1788889414",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:492741441",
+   "store": "SSENSE",
+   "brand": "AGOLDE",
+   "name": "Navy Atticus Denim Overshirt",
+   "price": 410.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/agolde/navy-atticus-denim-overshirt/492741441",
+   "image": "https://img.ssensemedia.com/images/271214M192002_1/agolde-navy-atticus-denim-overshirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Like your J.Crew denim popover shirt"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:889982361",
+   "store": "SSENSE",
+   "brand": "Dunst",
+   "name": "Red Checked Flannel BD Shirt",
+   "price": 170.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/dunst/red-checked-flannel-bd-shirt/889982361",
+   "image": "https://img.ssensemedia.com/images/262965M192007_1/dunst-red-checked-flannel-bd-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Like your BDG flannel shirt"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20197528046",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Classic-Fit Checked Poplin Shirt",
+   "price": 170.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-classic-fit-checked-poplin-shirt-20197528046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20197528046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "M",
+    "L",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20175144041",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Iconic Cotton Oxford Shirt",
+   "price": 175.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-iconic-cotton-oxford-shirt-20175144041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20175144041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "XXL",
+    "S",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20200832404",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Slim-Fit Roan Printed Stretch-Jersey Shirt  ",
+   "price": 199.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-slim-fit-roan-printed-stretch-jersey-shirt-20200832404",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20200832404?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XL",
+    "XXL",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189423041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Ivy-Fit Bold Striped Cotton Oxford Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-bold-striped-cotton-oxford-shirt-20189423041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189423041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "4XL",
+    "L",
+    "M",
+    "XXL",
+    "3XL",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20203214041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Peached Poplin Shirt",
+   "price": 209.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203214041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20203214041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "XXL",
+    "L",
+    "S",
+    "XL",
+    "XS"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20190813443",
+   "store": "Harry Rosen",
+   "brand": "Emporio Armani",
+   "name": "Mélange Virgin Wool Canvas Shirt",
+   "price": 274.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/emporio-armani-melange-virgin-wool-canvas-shirt-20190813443",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20190813443?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "XXL",
+    "3XL",
+    "M",
+    "L",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20187520040",
+   "store": "Harry Rosen",
+   "brand": "Patrick Assaraf",
+   "name": "Stretch-Pima Cotton Snap Overshirt ",
+   "price": 220.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/patrick-assaraf-stretch-pima-cotton-snap-overshirt-20187520040",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20187520040?w=600",
+   "colors": [
+    "Dark Green"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (green)",
+     "Your size in stock (M)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20158660404",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Roan Jacquard Cotton Shirt ",
+   "price": 199.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-roan-jacquard-cotton-shirt-20158660404",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20158660404?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "3XL",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189547041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Ivy-Fit Striped Cotton Oxford Shirt",
+   "price": 155.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-striped-cotton-oxford-shirt-20189547041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189547041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "3XL",
+    "XXL",
+    "M",
+    "4XL",
+    "L",
+    "XL",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20191887046",
+   "store": "Harry Rosen",
+   "brand": null,
+   "name": "Etro Paisley Stretch-Cotton Shirt",
+   "price": null,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/etro-paisley-stretch-cotton-shirt-20191887046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191887046?w=600",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Like your J.Crew polo shirt"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20184734209",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Liam Oxford Cotton Shirt ",
+   "price": 118.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184734209",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20184734209?w=600",
+   "colors": [
+    "Dark Brown"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "S",
+    "XL",
+    "M",
+    "XXL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222330294640",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Garment Dyed Rib Crewneck in Truffle",
+   "price": 168.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-garment-dyed-rib-crewneck-in-truffle",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_GARMENT_DYED_RIB_CREWNECK_TRUFFLE_02.jpg?v=1796748099",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206676529520",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Haddah V-Neck Sweater in Oak",
+   "price": 69.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-haddah-v-neck-sweater-in-oak",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HADDAH_VNECK_SWEATER_OAK_02.jpg?v=1793818326",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15456372228464",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Midweight Longsleeve in Juniper/Dark Slate/Birch/Pitch Navy Stripe",
+   "price": 62.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-midweight-longsleeve-in-juniper-dark-slate-birch-pitch-navy-stripe",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_MIDWEIGHT_LONGSLEEVE_JUNIPER_DARK_SLATE_BIRCH_PITCH_NAVY_STRIPE_02.jpg?v=1793816831",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222345433456",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Heavyweight Crew in Black",
+   "price": 62.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-heavyweight-crew-in-black",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HEAVYWEIGHT_CREW_BLACK_02.jpg?v=1793736467",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222300508528",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Hamatah Sweater in Truffle/Pitch Navy",
+   "price": 148.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-hamatah-sweater-in-truffle-pitch-navy",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_TRUFFLE_PITCH_NAVY_03.jpg?v=1793735857",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222299591024",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Hamatah Sweater in Birch Melange",
+   "price": 148.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-hamatah-sweater-in-birch-melange",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_BIRCH_MELANGE_02.jpg?v=1792787989",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222121169264",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Cozy Zip Hoodie in Truffle",
+   "price": 138.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-cozy-zip-hoodie-in-truffle",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_COZY_ZIP_HOODIE_TRUFFLE_02.jpg?v=1791553587",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15190026027376",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Baseball Longsleeve in Birch/Mahogany",
+   "price": 39.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-baseball-longsleeve-in-birch-mahogany",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_BASEBALL_LONGSLEEVE_BIRCH_MAHOGANY_02.jpg?v=1790971202",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222323052912",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Sahran Crewneck Sweater in Mahogany",
+   "price": 129.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-sahran-crewneck-sweater-in-mahogany",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_SAHRAN_CREWNECK_MOHAGANY_02.jpg?v=1790799410",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15288189714800",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Rib Crewneck Sweater in Pitch Navy/Winter Sky",
+   "price": 168.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-rib-crewneck-sweater-in-pitch-navy-winter-sky",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RIB_CREWNECK_SWEATER_WINTER_SKY_01.jpg?v=1790103915",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222301622640",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Hamatah Sweater in Cherry Red",
+   "price": 148.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-hamatah-sweater-in-cherry-red",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_CHERRY_RED_02.jpg?v=1790097900",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:14856230568304",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Rib Crewneck Sweater in Dark Taupe/Oat Melange",
+   "price": 168.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-rib-crewneck-sweater-in-dark-taupe-oat-melange",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RIB_CREWNECK_SWEATER_DARK_TAUPE_OAT_MELANGE_02_d91496a5-76ad-4171-858e-f4bc8425ddec.jpg?v=1790103754",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222119760240",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Twill Jacket in Black",
+   "price": 179.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-twill-jacket-in-black",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_TWILL_JACKET_BLACK_02.jpg?v=1790027289",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15253421130096",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Ramad Shirt in Charcoal",
+   "price": 109.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-ramad-shirt-in-charcoal",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RAMAD_SHIRT_CHARCOAL_MELANGE_02.jpg?v=1790026121",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15253988835696",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Rib Crewneck Sweater in Pebble Melange/Birch",
+   "price": 119.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-rib-crewneck-sweater-in-pebble-melange-birch",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RIB_CREWNECK_SWEATER_PEBBLE_MELANGE_BIRCH_02.jpg?v=1790012652",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206674563440",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Hamatah Sweater in Chocolate Plum",
+   "price": 148.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-hamatah-sweater-in-chocolate-plum",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_CHOCOLATE_PLUM_02.jpg?v=1789762404",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15190022127984",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Retro Ringer Tee in Birch/Mahogany",
+   "price": 49.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-retro-ringer-tee-in-birch-mahogany",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RETRO_RINGER_TEE_BIRCH_MAHOGANY_02.jpg?v=1789493871",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206675841392",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Atlas Waffle Longsleeve in Cardamom",
+   "price": 49.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-atlas-waffle-longsleeve-in-cardamom",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_ATLAS_WAFFLE_LONGSLEEVE_CARDAMON_02.jpg?v=1789488472",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15206675186032",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Sukun Fuzzy Sweater in Juniper/Pitch Navy",
+   "price": 129.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-sukun-fuzzy-sweater-in-juniper-pitch-navy",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_SUKUN_FUZZY_SWEATER_JUNIPER_PITCH_NAVY_02.jpg?v=1787243618",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:19546031",
+   "store": "SSENSE",
+   "brand": "WILLY CHAVARRIA",
+   "name": "Blue & Off-White Woolen Shirt",
+   "price": 1130.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/willy-chavarria/blue-and-off-white-woolen-shirt/19546031",
+   "image": "https://img.ssensemedia.com/images/262232M192057_1/willy-chavarria-blue-and-off-white-woolen-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:150420842",
+   "store": "SSENSE",
+   "brand": "R13",
+   "name": "Blue Drop Neck Work Shirt",
+   "price": 995.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/r13/blue-drop-neck-work-shirt/150420842",
+   "image": "https://img.ssensemedia.com/images/271021M192003_1/r13-blue-drop-neck-work-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:424047973",
+   "store": "SSENSE",
+   "brand": "R13",
+   "name": "Orange & Blue Shredded Seam Drop Neck Shirt",
+   "price": 995.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/r13/orange-and-blue-shredded-seam-drop-neck-shirt/424047973",
+   "image": "https://img.ssensemedia.com/images/271021M192007_1/r13-orange-and-blue-shredded-seam-drop-neck-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:452310283",
+   "store": "SSENSE",
+   "brand": "Versace",
+   "name": "Blue & Black Printed Silk Twill Regular Shirt",
+   "price": 2175.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/versace/blue-and-black-printed-silk-twill-regular-shirt/452310283",
+   "image": "https://img.ssensemedia.com/images/271404M192002_1/versace-blue-and-black-printed-silk-twill-regular-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "SSENSE:628660741",
+   "store": "SSENSE",
+   "brand": "R13",
+   "name": "Blue Pleated Front Work Shirt",
+   "price": 1065.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/r13/blue-pleated-front-work-shirt/628660741",
+   "image": "https://img.ssensemedia.com/images/271021M192000_1/r13-blue-pleated-front-work-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185530061",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "James Geometric OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-james-geometric-ooohcotton-shirt-20185530061",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185530061?w=600",
+   "colors": [
+    "Beige/Neutral"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "L",
+    "XL",
+    "S",
+    "3XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189491070",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Ivy-Fit Cotton Oxford Shirt",
+   "price": 194.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-cotton-oxford-shirt-20189491070",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189491070?w=600",
+   "colors": [
+    "White"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "XL",
+    "S",
+    "4XL",
+    "L",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20197596009",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Striped Knit Oxford Shirt",
+   "price": 175.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-striped-knit-oxford-shirt-20197596009",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20197596009?w=600",
+   "colors": [
+    "Burgundy"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "XXL",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20164979047",
+   "store": "Harry Rosen",
+   "brand": "Reigning Champ",
+   "name": "Warden Boiled Wool Overshirt",
+   "price": 350.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/reigning-champ-warden-boiled-wool-overshirt-20164979047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20164979047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Colour you wear (blue)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15222334980464",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Ali Crewneck Sweater in Juniper/Cream",
+   "price": 198.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-ali-crewneck-sweater-in-juniper-cream",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_ALI_CREWNECK_SWEATER_JUNIPER_CREAM_02.jpg?v=1789669307",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:19490041",
+   "store": "SSENSE",
+   "brand": "Acne Studios",
+   "name": "Off-White Horse Print Overshirt",
+   "price": 860.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/acne-studios/off-white-horse-print-overshirt/19490041",
+   "image": "https://img.ssensemedia.com/images/262129M192015_1/acne-studios-off-white-horse-print-overshirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:697692119",
+   "store": "SSENSE",
+   "brand": "R13",
+   "name": "Yellow Shredded Seam Drop Neck Shirt",
+   "price": 995.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/r13/yellow-shredded-seam-drop-neck-shirt/697692119",
+   "image": "https://img.ssensemedia.com/images/271021M192006_1/r13-yellow-shredded-seam-drop-neck-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:743992079",
+   "store": "SSENSE",
+   "brand": "AGOLDE",
+   "name": "Beige & Brown Mccoy Shirt",
+   "price": 540.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/agolde/beige-and-brown-mccoy-shirt/743992079",
+   "image": "https://img.ssensemedia.com/images/271214M192003_1/agolde-beige-and-brown-mccoy-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:470060469",
+   "store": "SSENSE",
+   "brand": "HELIOT EMIL",
+   "name": "Black Falerae LS Shirt",
+   "price": 465.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/heliot-emil/black-falerae-ls-shirt/470060469",
+   "image": "https://img.ssensemedia.com/images/271295M192003_1/heliot-emil-black-falerae-ls-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:19514671",
+   "store": "SSENSE",
+   "brand": "Descente ALLTERRAIN",
+   "name": "Black Seamless Long-Sleeve Shirt",
+   "price": 585.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/descente-allterrain/black-seamless-long-sleeve-shirt/19514671",
+   "image": "https://img.ssensemedia.com/images/271385M192002_1/descente-allterrain-black-seamless-long-sleeve-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:740006196",
+   "store": "SSENSE",
+   "brand": "Rick Owens",
+   "name": "Black Stone Short Outer Shirt",
+   "price": 1390.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/rick-owens/black-stone-short-outer-shirt/740006196",
+   "image": "https://img.ssensemedia.com/images/271232M192025_1/rick-owens-black-stone-short-outer-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:429491631",
+   "store": "SSENSE",
+   "brand": "Rick Owens",
+   "name": "Black Stone Work Shirt",
+   "price": 1225.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/rick-owens/black-stone-work-shirt/429491631",
+   "image": "https://img.ssensemedia.com/images/271232M192008_1/rick-owens-black-stone-work-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:979720521",
+   "store": "SSENSE",
+   "brand": "Rick Owens",
+   "name": "Black Stone Jumbo Faun Shirt",
+   "price": 1090.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/rick-owens/black-stone-jumbo-faun-shirt/979720521",
+   "image": "https://img.ssensemedia.com/images/271232M192034_1/rick-owens-black-stone-jumbo-faun-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:528790028",
+   "store": "SSENSE",
+   "brand": "Stefan Cooke",
+   "name": "Black & White Club Shirt",
+   "price": 965.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/stefan-cooke/black-and-white-club-shirt/528790028",
+   "image": "https://img.ssensemedia.com/images/271300M192000_1/stefan-cooke-black-and-white-club-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:59682734",
+   "store": "SSENSE",
+   "brand": "Stefan Cooke",
+   "name": "White Club Shirt",
+   "price": 915.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/stefan-cooke/white-club-shirt/59682734",
+   "image": "https://img.ssensemedia.com/images/271300M192001_1/stefan-cooke-white-club-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:382300356",
+   "store": "SSENSE",
+   "brand": "R13",
+   "name": "Red Drop Neck Shirt",
+   "price": 1065.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/r13/red-drop-neck-shirt/382300356",
+   "image": "https://img.ssensemedia.com/images/271021M192002_1/r13-red-drop-neck-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:19755961",
+   "store": "SSENSE",
+   "brand": "Neighborhood",
+   "name": "Black Half Zip LS Work Shirt",
+   "price": 335.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/neighborhood/black-half-zip-ls-work-shirt/19755961",
+   "image": "https://img.ssensemedia.com/images/262019M192000_1/neighborhood-black-half-zip-ls-work-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:39361543",
+   "store": "SSENSE",
+   "brand": "Hugo",
+   "name": "Black Zip-Front Overshirt",
+   "price": 300.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/hugo-hugo-boss/black-zip-front-overshirt/39361543",
+   "image": "https://img.ssensemedia.com/images/271084M192005_1/hugo-hugo-boss-black-zip-front-overshirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:984365649",
+   "store": "SSENSE",
+   "brand": "Hugo",
+   "name": "White Slim-Fit Cotton Shirt",
+   "price": 200.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/hugo-hugo-boss/white-slim-fit-cotton-shirt/984365649",
+   "image": "https://img.ssensemedia.com/images/271084M192009_1/hugo-hugo-boss-white-slim-fit-cotton-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:352711893",
+   "store": "SSENSE",
+   "brand": "Versace",
+   "name": "Gray Printed Silk Twill Shirt",
+   "price": 2450.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/versace/gray-printed-silk-twill-shirt/352711893",
+   "image": "https://img.ssensemedia.com/images/271404M192011_1/versace-gray-printed-silk-twill-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:471869051",
+   "store": "SSENSE",
+   "brand": "Versace",
+   "name": "Gray Printed Silk Twill Regular Shirt",
+   "price": 2175.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/versace/gray-printed-silk-twill-regular-shirt/471869051",
+   "image": "https://img.ssensemedia.com/images/271404M192006_1/versace-gray-printed-silk-twill-regular-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:704068511",
+   "store": "SSENSE",
+   "brand": "Levi's",
+   "name": "Khaki Sherpa Soft Worker Overshirt",
+   "price": 75.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/levis/khaki-sherpa-soft-worker-overshirt/704068511",
+   "image": "https://img.ssensemedia.com/images/262099M192000_1/levis-khaki-sherpa-soft-worker-overshirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:717259999",
+   "store": "SSENSE",
+   "brand": "Helmut Lang",
+   "name": "Black Sheer Cargo Shirt",
+   "price": 590.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/helmut-lang/black-sheer-cargo-shirt/717259999",
+   "image": "https://img.ssensemedia.com/images/271154M180000_1/helmut-lang-black-sheer-cargo-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "SSENSE:19572241",
+   "store": "SSENSE",
+   "brand": "HOPE",
+   "name": "Beige Relaxed Fit Shirt",
+   "price": 550.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/hope-mens/beige-relaxed-fit-shirt/19572241",
+   "image": "https://img.ssensemedia.com/images/262995M192005_1/hope-mens-beige-relaxed-fit-shirt.jpg",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
+   "id": "Harry Rosen:20177031066",
+   "store": "Harry Rosen",
+   "brand": "Gran Sasso",
+   "name": " Zig-Zag Cotton-Blend Knit Shirt",
+   "price": 284.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/gran-sasso-zig-zag-cotton-blend-knit-shirt-20177031066",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20177031066?w=600",
+   "colors": [
+    "Light Brown"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "56",
+    "48",
+    "50",
+    "52",
+    "54"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  }
+ ]
+}
