@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:14:22+00:00",
+ "updated": "2026-12-25T17:27:43+00:00",
  "stores": {
   "Kotn": {
    "ok": true,
@@ -1232,7 +1232,6 @@
    "sizes_in_stock": [
     "XS",
     "S",
-    "M",
     "L"
    ],
    "first_seen": "2026-12-25",
@@ -1240,7 +1239,7 @@
    "match": {
     "score": 1,
     "reasons": [
-     "Your size in stock (M, S)"
+     "Your size in stock (S)"
     ]
    }
   },
@@ -1425,8 +1424,7 @@
    "sizes_in_stock": [
     "XS",
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -1534,7 +1532,6 @@
    "material": null,
    "category": null,
    "sizes_in_stock": [
-    "S",
     "M",
     "L",
     "XL"
@@ -1544,7 +1541,7 @@
    "match": {
     "score": 1,
     "reasons": [
-     "Your size in stock (M, S)"
+     "Your size in stock (M)"
     ]
    }
   },
