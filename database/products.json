@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:45:13+00:00",
+ "updated": "2026-12-25T03:14:22+00:00",
  "stores": {
   "Kotn": {
    "ok": true,
@@ -611,36 +611,6 @@
    }
   },
   {
-   "id": "Kotn:15190002368880",
-   "store": "Kotn",
-   "brand": "Kotn",
-   "name": "Men's Rahil Denim in Dark Grey Wash",
-   "price": 158.0,
-   "currency": "CAD",
-   "url": "https://kotn.com/products/mens-rahil-denim-in-dark-grey-wash",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RAHIL_DENIM_DARK_GREY_WASH_01.jpg?v=1790963285",
-   "colors": [],
-   "material": null,
-   "category": null,
-   "sizes_in_stock": [
-    "28",
-    "29",
-    "30",
-    "31",
-    "32",
-    "34",
-    "36"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 2,
-    "reasons": [
-     "Like your J.Crew denim popover shirt"
-    ]
-   }
-  },
-  {
    "id": "Kotn:15222331015536",
    "store": "Kotn",
    "brand": "Kotn",
@@ -695,6 +665,36 @@
     "reasons": [
      "Colour you wear (blue)",
      "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Kotn:15190002368880",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Rahil Denim in Dark Grey Wash",
+   "price": 158.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-rahil-denim-in-dark-grey-wash",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RAHIL_DENIM_DARK_GREY_WASH_01.jpg?v=1790963285",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "34",
+    "36"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Like your J.Crew denim popover shirt"
     ]
    }
   },
@@ -1078,36 +1078,6 @@
    }
   },
   {
-   "id": "Harry Rosen:20184734209",
-   "store": "Harry Rosen",
-   "brand": "BOSS",
-   "name": "Liam Oxford Cotton Shirt ",
-   "price": 118.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184734209",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20184734209?w=600",
-   "colors": [
-    "Dark Brown"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "L",
-    "S",
-    "XL",
-    "M",
-    "XXL"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
    "id": "Kotn:15222330294640",
    "store": "Kotn",
    "brand": "Kotn",
@@ -1262,7 +1232,8 @@
    "sizes_in_stock": [
     "XS",
     "S",
-    "M"
+    "M",
+    "L"
    ],
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -1314,6 +1285,7 @@
    "material": null,
    "category": null,
    "sizes_in_stock": [
+    "XS",
     "S",
     "M",
     "L",
@@ -1371,6 +1343,7 @@
     "XS",
     "S",
     "M",
+    "L",
     "XL"
    ],
    "first_seen": "2026-12-25",
@@ -1549,6 +1522,33 @@
    }
   },
   {
+   "id": "Kotn:15222334980464",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Ali Crewneck Sweater in Juniper/Cream",
+   "price": 198.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-ali-crewneck-sweater-in-juniper-cream",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_ALI_CREWNECK_SWEATER_JUNIPER_CREAM_02.jpg?v=1789669307",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
    "id": "Kotn:15190022127984",
    "store": "Kotn",
    "brand": "Kotn",
@@ -1619,7 +1619,38 @@
    "sizes_in_stock": [
     "XS",
     "S",
-    "M"
+    "M",
+    "XL"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20184734209",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Liam Oxford Cotton Shirt ",
+   "price": 118.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184734209",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20184734209?w=600",
+   "colors": [
+    "Dark Brown"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "S",
+    "XL",
+    "M",
+    "XXL"
    ],
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
@@ -1855,29 +1886,6 @@
     "reasons": [
      "Colour you wear (blue)"
     ]
-   }
-  },
-  {
-   "id": "Kotn:15222334980464",
-   "store": "Kotn",
-   "brand": "Kotn",
-   "name": "Men's Ali Crewneck Sweater in Juniper/Cream",
-   "price": 198.0,
-   "currency": "CAD",
-   "url": "https://kotn.com/products/mens-ali-crewneck-sweater-in-juniper-cream",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_ALI_CREWNECK_SWEATER_JUNIPER_CREAM_02.jpg?v=1789669307",
-   "colors": [],
-   "material": null,
-   "category": null,
-   "sizes_in_stock": [
-    "L",
-    "XL"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 0,
-    "reasons": []
    }
   },
   {
