@@ -36,9 +36,124 @@
     .main {
       min-width: 0;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      padding: 24px;
+      padding: 40px 32px 64px;
+      gap: 48px;
+    }
+
+    /* ---------- New Finds ---------- */
+    .finds {
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .finds-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-bottom: 16px;
+    }
+
+    .finds h2 { font-size: 1.5rem; margin: 0; }
+    .finds .updated { color: #555; font-size: 0.9rem; margin: 0; }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filters button {
+      padding: 8px 14px;
+      font: inherit;
+      font-size: 0.9rem;
+      border: 1px solid #ccc;
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      cursor: pointer;
+    }
+
+    .filters button[aria-pressed="true"] {
+      background: #111;
+      border-color: #111;
+      color: #fff;
+    }
+
+    .filters button:focus-visible,
+    .find a:focus-visible {
+      outline: 3px solid #1a5fd0;
+      outline-offset: 2px;
+    }
+
+    .finds-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .find {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .find a {
+      color: inherit;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .find img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      background: #f2f2f2;
+    }
+
+    .find .info {
+      padding: 10px 12px 12px;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+      overflow-wrap: anywhere;
+    }
+
+    .find .store { color: #555; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .find .brand { font-weight: 600; }
+    .find .price { font-weight: 600; margin-top: 4px; }
+
+    .find .why {
+      margin: 8px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .find .why li {
+      background: #eef5ee;
+      color: #1d4d1d;
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 0.75rem;
     }
 
     .container {
@@ -241,6 +356,16 @@
           Join the waitlist
         </a>
       </div>
+
+      <!-- ===== New Finds (refreshed daily from database/products.json) ===== -->
+      <section class="finds" aria-labelledby="finds-heading">
+        <div class="finds-header">
+          <h2 id="finds-heading">New Finds for You</h2>
+          <p class="updated" id="finds-updated" aria-live="polite">Loading…</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter by store" id="finds-filters"></div>
+        <ul class="finds-grid" id="finds-grid"></ul>
+      </section>
     </main>
   </div>
 
@@ -341,6 +466,92 @@
     }
 
     loadWardrobe();
+
+    // ---------- New Finds ----------
+    const FINDS_URL = "database/products.json";
+    const findsGrid = document.getElementById("finds-grid");
+    const findsUpdated = document.getElementById("finds-updated");
+    const filters = document.getElementById("finds-filters");
+    const money = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
+    const isHttps = (u) => typeof u === "string" && u.startsWith("https://");
+
+    function renderFinds(products, store) {
+      findsGrid.replaceChildren();
+      const shown = store === "All" ? products : products.filter((p) => p.store === store);
+      for (const p of shown) {
+        if (!isHttps(p.url)) continue;
+        const li = document.createElement("li");
+        li.className = "find";
+
+        const a = document.createElement("a");
+        a.href = p.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.setAttribute("aria-label",
+          [p.brand, p.name, p.price != null ? money.format(p.price) : "", "at " + p.store, "(opens in new tab)"]
+            .filter(Boolean).join(", "));
+
+        const img = document.createElement("img");
+        if (isHttps(p.image)) img.src = p.image;
+        img.alt = "";
+        img.loading = "lazy";
+        img.referrerPolicy = "no-referrer";
+
+        const info = document.createElement("div");
+        info.className = "info";
+        const line = (cls, txt) => { const d = document.createElement("div"); d.className = cls; d.textContent = txt; return d; };
+        info.append(
+          line("store", p.store),
+          line("brand", p.brand || ""),
+          line("name", p.name),
+          line("price", p.price != null ? money.format(p.price) : "See price"),
+        );
+
+        const reasons = (p.match && p.match.reasons) || [];
+        if (reasons.length) {
+          const ul = document.createElement("ul");
+          ul.className = "why";
+          ul.setAttribute("aria-label", "Why it matches");
+          for (const r of reasons) { const li2 = document.createElement("li"); li2.textContent = r; ul.append(li2); }
+          info.append(ul);
+        }
+
+        a.append(img, info);
+        li.append(a);
+        findsGrid.append(li);
+      }
+    }
+
+    async function loadFinds() {
+      try {
+        const res = await fetch(FINDS_URL, { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        const products = data.products || [];
+
+        const when = data.updated ? new Date(data.updated).toLocaleString("en-CA", { dateStyle: "medium", timeStyle: "short" }) : "";
+        findsUpdated.textContent = products.length + " items" + (when ? " · updated " + when : "");
+
+        const stores = ["All", ...new Set(products.map((p) => p.store))];
+        for (const s of stores) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.textContent = s;
+          b.setAttribute("aria-pressed", s === "All" ? "true" : "false");
+          b.addEventListener("click", () => {
+            for (const other of filters.children) other.setAttribute("aria-pressed", "false");
+            b.setAttribute("aria-pressed", "true");
+            renderFinds(products, s);
+          });
+          filters.append(b);
+        }
+        renderFinds(products, "All");
+      } catch (err) {
+        findsUpdated.textContent = "Couldn't load new finds (" + err.message + ").";
+      }
+    }
+
+    loadFinds();
   </script>
 </body>
 </html>
