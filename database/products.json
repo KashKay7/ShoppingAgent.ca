@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:27:43+00:00",
+ "updated": "2026-12-26T16:43:58+00:00",
  "stores": {
   "Kotn": {
    "ok": true,
@@ -36,45 +36,12 @@
     "S"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 4,
     "reasons": [
      "Like your BDG flannel shirt",
      "Colour you wear (green)",
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Harry Rosen:20185534047",
-   "store": "Harry Rosen",
-   "brand": "Bugatchi",
-   "name": "Devon Plaid OoohCotton Shirt",
-   "price": 167.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/bugatchi-devon-plaid-ooohcotton-shirt-20185534047",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20185534047?w=600",
-   "colors": [
-    "Dark Blue"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XXL",
-    "3XL",
-    "M",
-    "S",
-    "XL",
-    "L"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 4,
-    "reasons": [
-     "Like your BDG flannel shirt",
-     "Colour you wear (blue)",
      "Your size in stock (M, S)"
     ]
    }
@@ -103,7 +70,7 @@
     "XXL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 4,
     "reasons": [
@@ -137,11 +104,79 @@
     "3XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 4,
     "reasons": [
      "Like your J.Crew denim popover shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185534047",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "Devon Plaid OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-devon-plaid-ooohcotton-shirt-20185534047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185534047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "3XL",
+    "M",
+    "S",
+    "XL",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189561046",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Block Check Flannel Shirt",
+   "price": 330.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-block-check-flannel-shirt-20189561046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189561046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XL",
+    "L",
+    "4XL",
+    "XXL",
+    "XS",
+    "3XL",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
      "Colour you wear (blue)",
      "Your size in stock (M, S)"
     ]
@@ -169,7 +204,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 4,
     "reasons": [
@@ -213,41 +248,6 @@
    }
   },
   {
-   "id": "Harry Rosen:20189561046",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Block Check Flannel Shirt",
-   "price": 330.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-block-check-flannel-shirt-20189561046",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189561046?w=600",
-   "colors": [
-    "Mid Blue"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "S",
-    "XL",
-    "L",
-    "4XL",
-    "XXL",
-    "XS",
-    "3XL",
-    "M"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 4,
-    "reasons": [
-     "Like your BDG flannel shirt",
-     "Colour you wear (blue)",
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
    "id": "Harry Rosen:20197555047",
    "store": "Harry Rosen",
    "brand": null,
@@ -271,6 +271,37 @@
    }
   },
   {
+   "id": "Harry Rosen:20189487075",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Denim Western Shirt",
+   "price": 246.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-denim-western-shirt-20189487075",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189487075?w=600",
+   "colors": [
+    "Black"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XS",
+    "XXL",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your J.Crew denim popover shirt",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
    "id": "Kotn:15222328525168",
    "store": "Kotn",
    "brand": "Kotn",
@@ -290,7 +321,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -319,7 +350,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -348,7 +379,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -376,7 +407,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -405,7 +436,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -434,7 +465,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -457,7 +488,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -480,7 +511,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -514,7 +545,7 @@
     "XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -545,7 +576,7 @@
     "M"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -573,7 +604,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
@@ -601,11 +632,72 @@
     "M"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 3,
     "reasons": [
      "Like your BDG flannel shirt",
+     "Your size in stock (M)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185528046",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "Geometric OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-geometric-ooohcotton-shirt-20185528046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185528046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "M",
+    "XXL",
+    "L",
+    "S"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185526046",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "Micro-Print OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-micro-print-ooohcotton-shirt-20185526046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185526046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
      "Your size in stock (M)"
     ]
    }
@@ -630,7 +722,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -659,7 +751,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -690,7 +782,7 @@
     "36"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -718,7 +810,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -741,7 +833,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -763,11 +855,44 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
      "Like your BDG flannel shirt"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189547041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Ivy-Fit Striped Cotton Oxford Shirt",
+   "price": 155.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-striped-cotton-oxford-shirt-20189547041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189547041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "3XL",
+    "XXL",
+    "M",
+    "4XL",
+    "L",
+    "XL",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
     ]
    }
   },
@@ -792,7 +917,7 @@
     "S"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -823,7 +948,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -854,7 +979,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -887,39 +1012,7 @@
     "S"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 2,
-    "reasons": [
-     "Colour you wear (blue)",
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Harry Rosen:20203214041",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Peached Poplin Shirt",
-   "price": 209.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203214041",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20203214041?w=600",
-   "colors": [
-    "Light Blue"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "M",
-    "XXL",
-    "L",
-    "S",
-    "XL",
-    "XS"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 2,
     "reasons": [
@@ -949,6 +1042,38 @@
     "M",
     "L",
     "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20203214041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Peached Poplin Shirt",
+   "price": 209.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203214041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20203214041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "XXL",
+    "L",
+    "S",
+    "XL",
+    "XS"
    ],
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
@@ -1023,39 +1148,6 @@
    }
   },
   {
-   "id": "Harry Rosen:20189547041",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Ivy-Fit Striped Cotton Oxford Shirt",
-   "price": 155.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-striped-cotton-oxford-shirt-20189547041",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189547041?w=600",
-   "colors": [
-    "Light Blue"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "3XL",
-    "XXL",
-    "M",
-    "4XL",
-    "L",
-    "XL",
-    "S"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 2,
-    "reasons": [
-     "Colour you wear (blue)",
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
    "id": "Harry Rosen:20191887046",
    "store": "Harry Rosen",
    "brand": null,
@@ -1074,6 +1166,151 @@
     "score": 2,
     "reasons": [
      "Like your J.Crew polo shirt"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20180827180",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Slim-Fit Roan Poplin Shirt ",
+   "price": 118.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-slim-fit-roan-poplin-shirt-20180827180",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20180827180?w=600",
+   "colors": [
+    "White"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "M",
+    "XXL",
+    "S",
+    "XL"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20183968075",
+   "store": "Harry Rosen",
+   "brand": "Burberry",
+   "name": "Stretch-Cotton Shirt",
+   "price": 710.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/burberry-stretch-cotton-shirt-20183968075",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20183968075?w=600",
+   "colors": [
+    "Black"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "S",
+    "M"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20184733170",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Liam Oxford Cotton Shirt ",
+   "price": 118.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184733170",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20184733170?w=600",
+   "colors": [
+    "Black"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "XXL",
+    "XL",
+    "S",
+    "M"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20181833006",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Contemporary-Fit Garment-Dyed Linen Shirt",
+   "price": 220.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-contemporary-fit-garment-dyed-linen-shirt-20181833006",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20181833006?w=600",
+   "colors": [
+    "Red"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20185529061",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "Multi-Check OoohCotton Shirt",
+   "price": 225.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-multi-check-ooohcotton-shirt-20185529061",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185529061?w=600",
+   "colors": [
+    "Beige/Neutral"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "L",
+    "M",
+    "3XL"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M)"
     ]
    }
   },
@@ -1097,7 +1334,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1125,7 +1362,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1153,7 +1390,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1181,7 +1418,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1209,7 +1446,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1235,7 +1472,7 @@
     "L"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1263,7 +1500,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1291,7 +1528,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1318,7 +1555,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1346,7 +1583,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1367,14 +1604,13 @@
    "material": null,
    "category": null,
    "sizes_in_stock": [
-    "XS",
     "S",
     "M",
     "L",
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1401,7 +1637,7 @@
     "L"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1427,7 +1663,7 @@
     "M"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1455,7 +1691,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1483,7 +1719,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1511,37 +1747,11 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
      "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Kotn:15222334980464",
-   "store": "Kotn",
-   "brand": "Kotn",
-   "name": "Men's Ali Crewneck Sweater in Juniper/Cream",
-   "price": 198.0,
-   "currency": "CAD",
-   "url": "https://kotn.com/products/mens-ali-crewneck-sweater-in-juniper-cream",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_ALI_CREWNECK_SWEATER_JUNIPER_CREAM_02.jpg?v=1789669307",
-   "colors": [],
-   "material": null,
-   "category": null,
-   "sizes_in_stock": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M)"
     ]
    }
   },
@@ -1565,7 +1775,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1593,7 +1803,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1620,37 +1830,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Harry Rosen:20184734209",
-   "store": "Harry Rosen",
-   "brand": "BOSS",
-   "name": "Liam Oxford Cotton Shirt ",
-   "price": 118.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184734209",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20184734209?w=600",
-   "colors": [
-    "Dark Brown"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "L",
-    "S",
-    "XL",
-    "M",
-    "XXL"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1672,7 +1852,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1694,7 +1874,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1716,7 +1896,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1738,7 +1918,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1760,7 +1940,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1790,38 +1970,7 @@
     "3XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Harry Rosen:20189491070",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Ivy-Fit Cotton Oxford Shirt",
-   "price": 194.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-cotton-oxford-shirt-20189491070",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189491070?w=600",
-   "colors": [
-    "White"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XXL",
-    "XL",
-    "S",
-    "4XL",
-    "L",
-    "M"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
@@ -1850,11 +1999,42 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 1,
     "reasons": [
      "Your size in stock (M)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20189491070",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Ivy-Fit Cotton Oxford Shirt",
+   "price": 194.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-cotton-oxford-shirt-20189491070",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189491070?w=600",
+   "colors": [
+    "White"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "XL",
+    "S",
+    "4XL",
+    "L",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
     ]
    }
   },
@@ -1886,6 +2066,28 @@
    }
   },
   {
+   "id": "Kotn:15222334980464",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Ali Crewneck Sweater in Juniper/Cream",
+   "price": 198.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-ali-crewneck-sweater-in-juniper-cream",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_ALI_CREWNECK_SWEATER_JUNIPER_CREAM_02.jpg?v=1789669307",
+   "colors": [],
+   "material": null,
+   "category": null,
+   "sizes_in_stock": [
+    "L"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "match": {
+    "score": 0,
+    "reasons": []
+   }
+  },
+  {
    "id": "SSENSE:19490041",
    "store": "SSENSE",
    "brand": "Acne Studios",
@@ -1899,7 +2101,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -1919,7 +2121,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -1939,7 +2141,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -1959,7 +2161,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -1979,7 +2181,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -1999,7 +2201,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2019,7 +2221,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2039,7 +2241,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2059,7 +2261,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2079,7 +2281,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2099,7 +2301,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2119,7 +2321,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2139,7 +2341,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2159,7 +2361,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2179,7 +2381,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2199,7 +2401,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2219,7 +2421,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2239,7 +2441,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
@@ -2259,7 +2461,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "match": {
     "score": 0,
     "reasons": []
