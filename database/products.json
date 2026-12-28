@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:12:21+00:00",
+ "updated": "2026-12-28T21:16:51+00:00",
  "stores": {
   "Kotn": {
    "ok": true,
@@ -15,6 +15,38 @@
   }
  },
  "products": [
+  {
+   "id": "Harry Rosen:20193741404",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Relaxed-Fit Cai Cotton Flannel Shirt",
+   "price": 172.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-relaxed-fit-cai-cotton-flannel-shirt-20193741404",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20193741404?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "match": {
+    "score": 4,
+    "reasons": [
+     "Like your BDG flannel shirt",
+     "Colour you wear (blue)",
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
   {
    "id": "Harry Rosen:20192825041",
    "store": "Harry Rosen",
@@ -36,7 +68,7 @@
     "XL"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 4,
     "reasons": [
@@ -101,7 +133,7 @@
     "XXL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 4,
     "reasons": [
@@ -135,7 +167,7 @@
     "3XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 4,
     "reasons": [
@@ -168,7 +200,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 4,
     "reasons": [
@@ -200,7 +232,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 4,
     "reasons": [
@@ -323,7 +355,7 @@
     "L"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -352,7 +384,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -381,7 +413,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -410,7 +442,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -438,7 +470,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -467,7 +499,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -496,7 +528,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -519,7 +551,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -542,7 +574,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -576,7 +608,7 @@
     "XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -607,12 +639,43 @@
     "M"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
      "Like your BDG flannel shirt",
      "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20191887046",
+   "store": "Harry Rosen",
+   "brand": "Etro",
+   "name": "Paisley Stretch-Cotton Shirt",
+   "price": 370.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/etro-paisley-stretch-cotton-shirt-20191887046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191887046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "44",
+    "42",
+    "39",
+    "43",
+    "41"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
+   "match": {
+    "score": 3,
+    "reasons": [
+     "Like your J.Crew polo shirt",
+     "Colour you wear (blue)"
     ]
    }
   },
@@ -635,7 +698,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -663,7 +726,7 @@
     "M"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 3,
     "reasons": [
@@ -673,29 +736,33 @@
    }
   },
   {
-   "id": "Harry Rosen:20177730047",
+   "id": "Harry Rosen:20193588047",
    "store": "Harry Rosen",
-   "brand": "Patrick Assaraf",
-   "name": "Seersucker Stretch Camp Shirt",
-   "price": 220.99,
+   "brand": "Champlain",
+   "name": "Fine-Wale Corduroy Shirt",
+   "price": 165.0,
    "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/patrick-assaraf-seersucker-stretch-camp-shirt-20177730047",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20177730047?w=600",
+   "url": "https://www.harryrosen.com/en/product/champlain-fine-wale-corduroy-shirt-20193588047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20193588047?w=600",
    "colors": [
     "Dark Blue"
    ],
    "material": null,
    "category": "Clothing > Casual Wear > Casual Shirts",
    "sizes_in_stock": [
+    "L",
+    "XL",
+    "XXL",
+    "S",
     "M"
    ],
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
      "Colour you wear (blue)",
-     "Your size in stock (M)"
+     "Your size in stock (M, S)"
     ]
    }
   },
@@ -721,12 +788,39 @@
     "M"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
      "Colour you wear (blue)",
      "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20177730047",
+   "store": "Harry Rosen",
+   "brand": "Patrick Assaraf",
+   "name": "Seersucker Stretch Camp Shirt",
+   "price": 220.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/patrick-assaraf-seersucker-stretch-camp-shirt-20177730047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20177730047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M"
+   ],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
+   "match": {
+    "score": 2,
+    "reasons": [
+     "Colour you wear (blue)",
+     "Your size in stock (M)"
     ]
    }
   },
@@ -752,7 +846,7 @@
     "S"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -811,7 +905,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -840,7 +934,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -871,7 +965,7 @@
     "36"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -899,7 +993,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -922,7 +1016,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -944,7 +1038,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -974,7 +1068,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -1006,7 +1100,7 @@
     "XS"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -1039,7 +1133,7 @@
     "S"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -1069,7 +1163,7 @@
     "S"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 2,
     "reasons": [
@@ -1237,24 +1331,63 @@
    }
   },
   {
-   "id": "Harry Rosen:20191887046",
+   "id": "Harry Rosen:20191592067",
    "store": "Harry Rosen",
-   "brand": null,
-   "name": "Etro Paisley Stretch-Cotton Shirt",
-   "price": null,
+   "brand": "Canali",
+   "name": "Herringbone Cotton-Lyocell Shirt",
+   "price": 370.99,
    "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/etro-paisley-stretch-cotton-shirt-20191887046",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20191887046?w=600",
-   "colors": [],
+   "url": "https://www.harryrosen.com/en/product/canali-herringbone-cotton-lyocell-shirt-20191592067",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191592067?w=600",
+   "colors": [
+    "Mid Brown"
+   ],
    "material": null,
-   "category": null,
-   "sizes_in_stock": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "L",
+    "XL",
+    "3XL",
+    "XXL",
+    "S"
+   ],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
-    "score": 2,
+    "score": 1,
     "reasons": [
-     "Like your J.Crew polo shirt"
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20184734209",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Liam Oxford Cotton Shirt ",
+   "price": 118.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184734209",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20184734209?w=600",
+   "colors": [
+    "Dark Brown"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "S",
+    "XL",
+    "M",
+    "XXL"
+   ],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
     ]
    }
   },
@@ -1287,67 +1420,6 @@
    }
   },
   {
-   "id": "Harry Rosen:20191592067",
-   "store": "Harry Rosen",
-   "brand": "Canali",
-   "name": "Herringbone Cotton-Lyocell Shirt",
-   "price": 370.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/canali-herringbone-cotton-lyocell-shirt-20191592067",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20191592067?w=600",
-   "colors": [
-    "Mid Brown"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "M",
-    "L",
-    "XL",
-    "3XL",
-    "XXL",
-    "S"
-   ],
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Harry Rosen:20184734209",
-   "store": "Harry Rosen",
-   "brand": "BOSS",
-   "name": "Liam Oxford Cotton Shirt ",
-   "price": 118.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/boss-liam-oxford-cotton-shirt-20184734209",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20184734209?w=600",
-   "colors": [
-    "Dark Brown"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "L",
-    "S",
-    "XL",
-    "M",
-    "XXL"
-   ],
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
    "id": "Harry Rosen:20180827180",
    "store": "Harry Rosen",
    "brand": "BOSS",
@@ -1369,7 +1441,7 @@
     "XL"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1397,7 +1469,35 @@
     "M"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
+   "match": {
+    "score": 1,
+    "reasons": [
+     "Your size in stock (M, S)"
+    ]
+   }
+  },
+  {
+   "id": "Harry Rosen:20181833006",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Contemporary-Fit Garment-Dyed Linen Shirt",
+   "price": 220.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-contemporary-fit-garment-dyed-linen-shirt-20181833006",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20181833006?w=600",
+   "colors": [
+    "Red"
+   ],
+   "material": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1435,34 +1535,6 @@
    }
   },
   {
-   "id": "Harry Rosen:20181833006",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Contemporary-Fit Garment-Dyed Linen Shirt",
-   "price": 220.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-contemporary-fit-garment-dyed-linen-shirt-20181833006",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20181833006?w=600",
-   "colors": [
-    "Red"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "S",
-    "M",
-    "L"
-   ],
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
    "id": "Kotn:15222330294640",
    "store": "Kotn",
    "brand": "Kotn",
@@ -1482,7 +1554,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1510,7 +1582,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1538,7 +1610,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1566,7 +1638,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1594,7 +1666,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1620,7 +1692,7 @@
     "M"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1648,7 +1720,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1676,7 +1748,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1703,7 +1775,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1730,7 +1802,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1757,7 +1829,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1784,7 +1856,7 @@
     "L"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1810,7 +1882,7 @@
     "M"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1838,7 +1910,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1866,7 +1938,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1894,7 +1966,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1922,7 +1994,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1950,7 +2022,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1977,7 +2049,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -1999,7 +2071,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2021,7 +2093,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2043,7 +2115,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2065,7 +2137,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2087,7 +2159,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2117,7 +2189,7 @@
     "3XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2146,7 +2218,7 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 1,
     "reasons": [
@@ -2231,7 +2303,7 @@
     "L"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2250,10 +2322,10 @@
    "material": null,
    "category": null,
    "sizes_in_stock": [
-    "L"
+    "XS"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2273,7 +2345,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2293,7 +2365,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2313,7 +2385,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2333,7 +2405,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2353,7 +2425,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2373,7 +2445,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2393,7 +2465,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2413,7 +2485,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2433,7 +2505,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2453,7 +2525,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2473,7 +2545,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2493,7 +2565,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2513,7 +2585,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2533,7 +2605,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2553,7 +2625,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2573,7 +2645,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2593,7 +2665,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2613,7 +2685,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
@@ -2633,7 +2705,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "match": {
     "score": 0,
     "reasons": []
