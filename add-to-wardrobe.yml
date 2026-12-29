@@ -1,27 +1,28 @@
 name: Add to wardrobe
 
-# Runs when the "Add to wardrobe" issue form is submitted (the site's "Add by link" box opens it).
-# Only issues opened by the repo owner are processed; anyone else's are ignored.
-# The issue text is untrusted: it is passed to the script only through an environment
-# variable and never pasted into a shell command.
+# Started by the site's "Add by link" box (through the GitHub API, using the key you
+# saved in your browser), or by hand from the Actions tab with "Run workflow".
+# Only people with write access to this repo can start it.
+# The link and size are passed to the script only through environment variables and
+# never pasted into a shell command.
 
 on:
-  issues:
-    types: [opened]
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Product link (https://...)
+        required: true
+        type: string
+      size:
+        description: Size you own (optional)
+        required: false
+        type: string
 
 permissions:
   contents: write            # commit database/wardrobe.jsonl and the photo
-  issues: write              # comment on and close the issue
-
-concurrency:
-  group: wardrobe-writes
-  cancel-in-progress: false
 
 jobs:
   add:
-    if: >-
-      github.event.issue.author_association == 'OWNER' &&
-      startsWith(github.event.issue.title, 'Add to wardrobe')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -31,48 +32,27 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Read the product page and add the item
-        id: add
+      - name: Read the product page, add the item and save it
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
+          PRODUCT_URL: ${{ inputs.url }}
+          PRODUCT_SIZE: ${{ inputs.size }}
         run: |
           set -o pipefail
-          python scripts/add_from_url.py 2>&1 | tee result.txt
-
-      - name: Save changes
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add database/wardrobe.jsonl database/images
-          if git diff --cached --quiet; then
-            echo "Nothing new to save."
-            exit 0
-          fi
-          git commit -m "Add wardrobe item from issue #${ISSUE_NUMBER}"
-          for i in 1 2 3; do
-            git pull --rebase --quiet && git push && exit 0
-            sleep 5
+          # If another run (or the daily refresh) pushes first, start again from the
+          # latest main so item numbers never clash.
+          for i in 1 2 3 4 5; do
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            python scripts/add_from_url.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+            git add database/wardrobe.jsonl database/images
+            if git diff --cached --quiet; then
+              exit 0                      # already in the wardrobe
+            fi
+            git commit --quiet -m "Add wardrobe item from link"
+            git push --quiet origin HEAD:main && exit 0
+            echo "Someone else pushed first; trying again." | tee -a "$GITHUB_STEP_SUMMARY"
+            sleep $((i * 3))
           done
           exit 1
-        env:
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-
-      - name: Reply and close the issue
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-          OUTCOME: ${{ job.status }}
-        run: |
-          {
-            if [ "$OUTCOME" = "success" ]; then
-              echo "Done. It will show in My Wardrobe once the site redeploys (about a minute)."
-            else
-              echo "Couldn't add this one. Details:"
-            fi
-            echo
-            echo '```'
-            tail -n 20 result.txt 2>/dev/null || echo "(no output)"
-            echo '```'
-          } > reply.md
-          gh issue close "$ISSUE_NUMBER" --comment "$(cat reply.md)"

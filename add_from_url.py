@@ -5,12 +5,14 @@ Add a wardrobe item from a product link.
     python3 scripts/add_from_url.py https://kotn.com/products/... [--size M]
 
 Reads the product page (schema.org JSON-LD, falling back to OpenGraph tags), downloads
-the main photo to database/images/, and appends one line to database/wardrobe.jsonl.
-The site shows it as a My Wardrobe card on its next load.
+the main photo to database/images/, and appends one line to database/wardrobe.jsonl
+with the same fields, in the same order, as the photo-based items. The product link
+goes in "source_photo" (it is where the photo came from); price and the store's
+material wording go in "notes".
 
-On GitHub this is run by .github/workflows/add-to-wardrobe.yml when you submit the
-"Add to wardrobe" issue form (the site's "Add by link" box opens it for you). In that
-case the link and size are read from the ISSUE_BODY environment variable instead.
+On GitHub this is run by .github/workflows/add-to-wardrobe.yml, which the site's
+"Add by link" box starts directly. There the link and size come from the
+PRODUCT_URL / PRODUCT_SIZE environment variables.
 
 Standard library only.
 """
@@ -37,25 +39,27 @@ IMAGES_DIR = DB / "images"
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 IMAGE_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/avif": ".avif"}
 
-# (words in the product name, category, subcategory). First match wins, so specific first.
+# (words in the name, category, subcategory, id prefix, usual formality). First match wins.
 KINDS = [
-    (["overshirt", "shacket"], "top", "overshirt"),
-    (["flannel"], "top", "flannel shirt"),
-    (["popover"], "top", "popover shirt"),
-    (["denim shirt", "chambray"], "top", "denim shirt"),
-    (["oxford"], "top", "oxford shirt"),
-    (["polo"], "top", "polo shirt"),
-    (["t-shirt", "tee"], "top", "t-shirt"),
-    (["henley"], "top", "henley"),
-    (["hoodie", "sweatshirt"], "top", "sweatshirt"),
-    (["cardigan"], "top", "cardigan"),
-    (["sweater", "crewneck", "knit", "pullover", "turtleneck"], "top", "sweater"),
-    (["shirt"], "top", "button-up shirt"),
-    (["jacket", "blazer", "coat", "parka", "vest"], "outerwear", "jacket"),
-    (["jeans"], "bottom", "jeans"),
-    (["chino", "trouser", "pant"], "bottom", "trousers"),
-    (["short"], "bottom", "shorts"),
-    (["sneaker", "boot", "loafer", "shoe"], "footwear", "shoes"),
+    (["overshirt", "shacket"], "top", "overshirt", "shirt", "casual"),
+    (["flannel"], "top", "flannel shirt", "shirt", "casual"),
+    (["popover"], "top", "popover shirt", "shirt", "casual"),
+    (["denim shirt", "chambray"], "top", "denim shirt", "shirt", "casual"),
+    (["oxford"], "top", "oxford shirt", "shirt", "smart-casual"),
+    (["button-down", "button down"], "top", "button-down shirt", "shirt", "smart-casual"),
+    (["polo"], "top", "polo shirt", "shirt", "casual"),
+    (["t-shirt", "tee"], "top", "t-shirt", "tee", "casual"),
+    (["henley"], "top", "henley", "tee", "casual"),
+    (["hoodie", "sweatshirt"], "top", "sweatshirt", "sweater", "casual"),
+    (["cardigan"], "top", "cardigan", "sweater", "smart-casual"),
+    (["sweater", "crewneck", "knit", "pullover", "turtleneck"], "top", "sweater", "sweater", "smart-casual"),
+    (["shirt"], "top", "button-up shirt", "shirt", "smart-casual"),
+    (["blazer", "sport coat"], "outerwear", "blazer", "jacket", "formal"),
+    (["jacket", "coat", "parka", "vest"], "outerwear", "jacket", "jacket", "casual"),
+    (["jeans"], "bottom", "jeans", "pants", "casual"),
+    (["chino", "trouser", "pant"], "bottom", "trousers", "pants", "smart-casual"),
+    (["shorts"], "bottom", "shorts", "pants", "casual"),
+    (["sneaker", "boot", "loafer", "shoe"], "footwear", "shoes", "shoes", None),
 ]
 PATTERNS = [
     (["plaid", "tartan", "check", "gingham", "buffalo"], "plaid"),
@@ -65,10 +69,31 @@ PATTERNS = [
     (["camo"], "camouflage"),
     (["print"], "printed"),
 ]
-COLOURS = ["off-white", "black", "white", "navy", "blue", "indigo", "green", "olive", "red", "burgundy",
+# Longest first so "off-white" wins over "white" and "dark blue" over "blue".
+COLOURS = ["off-white", "dark blue", "light blue", "dark green", "black", "white", "navy", "blue", "indigo", "green", "olive", "red", "burgundy",
            "maroon", "brown", "tan", "beige", "khaki", "camel", "grey", "gray", "charcoal", "cream",
            "ivory", "ecru", "pink", "purple", "yellow", "mustard", "orange", "teal"]
 FITS = ["slim", "relaxed", "oversized", "regular", "classic", "boxy"]
+_COLOUR_RE = re.compile(r"\b(" + "|".join(sorted(COLOURS, key=len, reverse=True)) + r")\b")
+NOT_COLOUR = re.compile(r"\b(plaid|tartan|check|checks|stripe|stripes|striped|print|heather|melange|marl)\b")
+# (phrases to look for, neckline value). Checked against the name, description and page text.
+NECKLINES = [
+    (["button-down collar", "button down collar", "button-down"], "button-down collar"),
+    (["spread collar", "cutaway collar"], "spread collar"),
+    (["point collar"], "point collar"),
+    (["band collar", "mandarin collar", "grandad collar"], "band collar"),
+    (["camp collar", "cuban collar", "resort collar"], "camp collar"),
+    (["shawl collar"], "shawl collar"),
+    (["polo collar"], "polo collar"),
+    (["half-zip", "quarter-zip", "quarter zip"], "half-zip collar"),
+    (["mock neck", "mockneck"], "mock neck"),
+    (["turtleneck", "roll neck"], "turtleneck"),
+    (["v-neck"], "v-neck"),
+    (["crew neck", "crewneck"], "crew neck"),
+    (["hooded", "hoodie"], "hood"),
+]
+DEFAULT_NECKLINE = {"polo shirt": "polo collar with button placket", "t-shirt": "crew neck", "sweatshirt": "crew neck"}
+WARM = {"wool", "cashmere", "alpaca", "mohair"}
 
 
 # ----------------------------------------------------------------------- reading the page
@@ -113,6 +138,7 @@ def read_product(url: str) -> dict:
         "color": first(ld.get("color")) or first(variant.get("color")) or meta.get("product:color"),
         "material_raw": first(ld.get("material")) or first(variant.get("material")),
         "composition": composition(page),
+        "page_text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page)).lower(),
         "description": first(ld.get("description")) or meta.get("og:description") or meta.get("description"),
         "price": to_price(offers.get("price") or meta.get("product:price:amount") or meta.get("og:price:amount")),
         "currency": offers.get("priceCurrency") or meta.get("product:price:currency"),
@@ -142,17 +168,59 @@ def has_word(text: str, words: List[str]) -> bool:
     return any(re.search(rf"\b{re.escape(w)}", text) for w in words)
 
 
-def guess_colour(info: dict) -> Optional[str]:
-    if info.get("color"):
-        return info["color"].lower()
-    # Kotn style: "Men's Shadow Plaid Shirt in Persimmon Plaid"
-    m = re.search(r"\bin ([A-Za-z /&-]+)$", info.get("name") or "")
-    if m:
-        return m.group(1).strip().lower()
-    # SSENSE style: "Blue Social Sculpture Denim Shirt"
-    name = (info.get("name") or "").lower()
-    found = [(m.start(), c) for c in COLOURS if (m := re.search(rf"\b{c}\b", name))]
-    return min(found)[1] if found else None
+def colours(info: dict) -> List[str]:
+    """Primary colour first, then the others, e.g. 'Gypsum/Black Plaid' -> ['gypsum', 'black']."""
+    raw = info.get("color")
+    if not raw:  # Kotn style: "Men's Shadow Plaid Shirt in Persimmon Plaid"
+        m = re.search(r"\bin ([A-Za-z /&-]+)$", info.get("name") or "")
+        raw = m.group(1) if m else None
+    if raw:
+        parts = [NOT_COLOUR.sub("", x).strip(" -").lower() for x in re.split(r"/|&|,|\band\b", raw)]
+        return [x for x in dict.fromkeys(parts) if x]
+    # SSENSE style: "Blue & Off-White Woolen Shirt"
+    return list(dict.fromkeys(m.group(1) for m in _COLOUR_RE.finditer((info.get("name") or "").lower())))
+
+
+def guess_sleeves(text: str, subcategory: Optional[str], category: str) -> Optional[str]:
+    if re.search(r"\bsleeveless\b", text):
+        return "sleeveless"
+    if re.search(r"\bshort[- ]sleeved?\b", text):
+        return "short"
+    if re.search(r"\blong[- ]sleeved?\b", text):
+        return "long"
+    if subcategory in ("t-shirt", "polo shirt"):
+        return "short"
+    return "long" if category in ("top", "outerwear") else None
+
+
+def guess_neckline(name_desc: str, page_text: str, subcategory: Optional[str]) -> Optional[str]:
+    for text in (name_desc, page_text):
+        for words, value in NECKLINES:
+            if has_word(text, words):
+                return value
+    return DEFAULT_NECKLINE.get(subcategory)
+
+
+def guess_season(material: List[str], subcategory: Optional[str], name: str) -> List[str]:
+    if WARM & set(material) or subcategory in ("flannel shirt", "sweater", "cardigan") or has_word(name, ["corduroy", "fleece"]):
+        return ["fall", "winter"]
+    if "linen" in material or subcategory in ("t-shirt", "shorts"):
+        return ["spring", "summer"]
+    if subcategory == "denim shirt" or has_word(name, ["denim", "chambray"]):
+        return ["spring", "summer", "fall"]
+    return ["fall", "winter", "spring"]
+
+
+def describe(colour: Optional[str], fit: Optional[str], brand: Optional[str], pattern: Optional[str],
+             subcategory: Optional[str], name: str, material_text: Optional[str]) -> str:
+    """Same style as the photo items: 'Dark blue relaxed-fit BOSS flannel shirt in 100% cotton.'"""
+    shown_pattern = pattern if pattern and pattern != "solid" and pattern not in (subcategory or "") else None
+    kind = " ".join(x for x in [shown_pattern,
+                                subcategory] if x) or name
+    words = " ".join(x for x in [colour, fit and fit + "-fit", brand, kind] if x)
+    if material_text and re.match(r"\d", material_text):
+        words += " in " + material_text
+    return words[:1].upper() + words[1:] + "."
 
 
 def load_items() -> List[dict]:
@@ -161,27 +229,35 @@ def load_items() -> List[dict]:
     return [json.loads(line) for line in WARDROBE_FILE.read_text().splitlines() if line.strip()]
 
 
-def next_id(items: List[dict]) -> str:
-    nums = [int(m.group(1)) for it in items if (m := re.search(r"-(\d+)$", str(it.get("item_id", ""))))]
-    return f"item-{max(nums, default=0) + 1:03d}"
+def next_id(items: List[dict], prefix: str) -> str:
+    """shirt-001 ... shirt-004 already exist -> shirt-005."""
+    nums = [int(m.group(1)) for it in items
+            if (m := re.fullmatch(re.escape(prefix) + r"-(\d+)", str(it.get("item_id", ""))))]
+    return f"{prefix}-{max(nums, default=0) + 1:03d}"
 
 
 def build_item(url: str, size: Optional[str], items: List[dict]) -> dict:
     info = read_product(url)
     if not info["name"]:
         raise ValueError("couldn't find a product name on that page")
-    item_id = next_id(items)
     name = info["name"].lower()
+    name_desc = name + " " + (info["description"] or "").lower()
 
-    category, subcategory = "top", None
-    for words, cat, sub in KINDS:
+    category, subcategory, prefix, formality = "top", None, "item", None
+    for words, cat, sub, pre, formal in KINDS:
         if has_word(name, words):
-            category, subcategory = cat, sub
+            category, subcategory, prefix, formality = cat, sub, pre, formal
             break
+    if has_word(name, ["dress shirt", "tuxedo", "suit"]):
+        formality = "formal"
     pattern = next((p for words, p in PATTERNS if has_word(name, words)), None)
+    if pattern is None and subcategory and category in ("top", "bottom"):
+        pattern = "solid" if not has_word(name_desc, ["print", "pattern", "graphic"]) else None
     fit = next((f for f in FITS if has_word(name, [f])), None)
     material_text = info["composition"] or info["material_raw"]
     material = fibres(material_text) if material_text else fibres(info["name"])
+    cols = colours(info)
+    item_id = next_id(items, prefix)
 
     file_name = None
     if info["image"]:
@@ -190,58 +266,52 @@ def build_item(url: str, size: Optional[str], items: List[dict]) -> dict:
         except Exception as e:  # still add the item; the card just has no photo
             print(f"  image download failed: {e}")
 
-    notes = ["Added from a product link; details read from the store page, please check."]
-    if not material:
-        notes.append("Material not listed on the page.")
+    host = (urlsplit(url).hostname or "").removeprefix("www.")
+    notes = [f'Added from a product link ({host}): "{info["name"]}".']
+    if info["price"] is not None:
+        notes.append(f"Price when added: {info['price']:.2f} {info['currency'] or 'CAD'}.")
+    if material_text:
+        notes.append(f"Material from store page: {material_text}.")
+    else:
+        notes.append("Material not listed on the store page; check care tag.")
     if not size:
         notes.append("Size not given; please add.")
+    notes.append("Sleeves, neckline, season and formality are guessed from the listing; please check.")
 
+    # Same keys, same order as the photo-based items in wardrobe.jsonl.
     return {
         "item_id": item_id,
         "file_name": file_name,
-        "source_url": url,
+        "source_photo": url,
         "category": category,
         "subcategory": subcategory,
-        "color_primary": guess_colour(info),
-        "color_secondary": [],
+        "color_primary": cols[0] if cols else None,
+        "color_secondary": cols[1:],
         "pattern": pattern,
         "material": material or None,
-        "material_text": material_text,
         "fit": fit,
+        "sleeve_length": guess_sleeves(name_desc, subcategory, category),
+        "neckline": guess_neckline(name_desc, info["page_text"], subcategory),
+        "season": guess_season(material, subcategory, name),
+        "formality": formality,
         "brand": info["brand"],
         "size": size.upper() if size else None,
-        "name": info["name"],
-        "description": (info["description"] or info["name"])[:300],
-        "price_paid": info["price"],
-        "currency": info["currency"],
-        "added_via": "url",
+        "description": describe(cols[0] if cols else None, fit, info["brand"], pattern,
+                                subcategory, info["name"], material_text),
         "human_verified": False,
         "notes": " ".join(notes),
     }
 
 
-# ---------------------------------------------------------------------------------- input
-
-def from_issue_body(body: str):
-    """Issue forms arrive as '### Product link\\n\\nhttps://...\\n\\n### Size (optional)\\n\\nM'."""
-    sections = dict(re.findall(r"^###\s*(.+?)\s*$\n+(.*?)(?=^###|\Z)", body, re.M | re.S))
-    link = next((v for k, v in sections.items() if "link" in k.lower()), body)
-    size = next((v for k, v in sections.items() if "size" in k.lower()), "")
-    m = re.search(r"https://[^\s<>()\"']+", link)
-    size = size.strip()
-    size = None if not size or size == "_No response_" else size[:10]
-    return (m.group(0) if m else None), size
-
+# ---------------------------------------------------------------------------------- main
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("url", nargs="?")
-    ap.add_argument("--size")
+    ap.add_argument("url", nargs="?", default=os.environ.get("PRODUCT_URL", "").strip())
+    ap.add_argument("--size", default=os.environ.get("PRODUCT_SIZE", "").strip())
     args = ap.parse_args()
 
-    url, size = args.url, args.size
-    if not url and os.environ.get("ISSUE_BODY"):
-        url, size = from_issue_body(os.environ["ISSUE_BODY"])
+    url, size = args.url, (args.size or None)
     if not url or not url.startswith("https://") or not urlsplit(url).hostname:
         print("Need a product link that starts with https://")
         return 1
@@ -250,21 +320,21 @@ def main() -> int:
         size = None
 
     items = load_items()
-    if any(it.get("source_url") == url for it in items):
+    if any(it.get("source_photo") == url for it in items):
         print(f"Already in your wardrobe: {url}")
         return 0
 
     item = build_item(url, size, items)
+    text = WARDROBE_FILE.read_text() if WARDROBE_FILE.exists() else ""
     with WARDROBE_FILE.open("a") as f:
-        if WARDROBE_FILE.stat().st_size and not WARDROBE_FILE.read_text().endswith("\n"):
+        if text and not text.endswith("\n"):
             f.write("\n")
         f.write(json.dumps(item, ensure_ascii=False) + "\n")
 
-    label = " ".join(x for x in [item["brand"], item["name"]] if x)
     extra = ", ".join(x for x in [item["size"] and "size " + item["size"],
                                   item["material"] and "/".join(item["material"]),
                                   None if item["file_name"] else "no photo"] if x)
-    print(f"Added {item['item_id']}: {label}" + (f" ({extra})" if extra else ""))
+    print(f"Added {item['item_id']}: {item['description']}" + (f" ({extra})" if extra else ""))
     return 0
 
 

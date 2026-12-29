@@ -414,6 +414,19 @@
     .add-form button { margin-top: 8px; background: #111; color: #fff; }
     .add-form .hint { margin: 8px 0 0; }
 
+    .connect { margin: -8px 0 18px; font-size: 0.85rem; }
+    .connect summary { cursor: pointer; color: #555; }
+    .connect summary:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 2px; }
+    .connect form { margin-top: 8px; }
+    .connect label { display: block; font-weight: 600; margin-bottom: 4px; }
+    .connect input { width: 100%; padding: 8px; font: inherit; border: 1px solid #ccc; border-radius: 6px; }
+    .connect button {
+      margin-top: 8px; padding: 6px 12px; font: inherit; font-weight: 600;
+      border: 1px solid #111; border-radius: 8px; background: #fff; color: #111; cursor: pointer;
+    }
+    .connect input:focus-visible, .connect button:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 2px; }
+    .connect a { color: #1a5fd0; }
+
     .detail a { color: #1a5fd0; }
 
     /* ---------- Item detail popup ---------- */
@@ -499,9 +512,23 @@
                  aria-label="Size you own (optional)" />
         </div>
         <button type="submit">Add to wardrobe</button>
-        <p class="hint" id="add-hint">Opens a pre-filled GitHub form. Press “Create” there and the
-          card shows up here in about a minute.</p>
+        <p class="hint" id="add-hint" aria-live="polite">The card shows up here in 1–2 minutes.</p>
       </form>
+      <details class="connect" id="connect">
+        <summary id="connect-status">Connect GitHub (one-time setup)</summary>
+        <form id="connect-form">
+          <label for="gh-key">GitHub key</label>
+          <input id="gh-key" type="password" autocomplete="off" spellcheck="false"
+                 placeholder="github_pat_…" aria-describedby="connect-hint" />
+          <div class="add-row">
+            <button type="submit">Save key</button>
+            <button type="button" id="gh-forget">Remove key</button>
+          </div>
+          <p class="hint" id="connect-hint" aria-live="polite">Saved in this browser only, never in the
+            site's code. <a href="https://github.com/KashKay7/ShoppingAgent.ca#add-by-link-setup"
+            target="_blank" rel="noopener noreferrer">How to make a key (opens in new tab)</a></p>
+        </form>
+      </details>
       <ul class="grid" id="wardrobe-grid"></ul>
     </aside>
 
@@ -632,9 +659,9 @@
 
       const link = $("item-link");
       link.replaceChildren();
-      if (isHttps(item.source_url)) {
+      if (isHttps(item.source_photo)) {    // items added by link keep the product link here
         const a = el("a", "", "View on store site (opens in new tab)");
-        a.href = item.source_url;
+        a.href = item.source_photo;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         link.append(a);
@@ -652,7 +679,7 @@
     const setPending = (list) => localStorage.setItem(PENDING_KEY, JSON.stringify(list));
 
     function renderWardrobe() {
-      const added = new Set(wardrobe.map((it) => it.source_url).filter(Boolean));
+      const added = new Set(wardrobe.map((it) => it.source_photo).filter(Boolean));
       const pending = getPending().filter((p) => !added.has(p.url) && Date.now() - p.at < DAY_MS);
       setPending(pending);
 
@@ -665,8 +692,16 @@
         const li = el("li", "card pending");
         let host = p.url;
         try { host = new URL(p.url).hostname.replace(/^www\./, ""); } catch {}
-        li.append(el("div", "placeholder", "Adding…"),
-                  el("div", "meta", "From " + host));
+        const meta = el("div", "meta", "From " + host);
+        const stuck = Date.now() - p.at > 5 * 60 * 1000;   // the job normally takes 1–2 minutes
+        if (stuck) {
+          const a = el("a", "", "Not added yet. Check the Actions tab (opens in new tab)");
+          a.href = "https://github.com/" + REPO + "/actions/workflows/add-to-wardrobe.yml";
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          meta.append(el("br"), a);
+        }
+        li.append(el("div", "placeholder", stuck ? "Taking longer than usual" : "Adding…"), meta);
         grid.append(li);
       }
       for (const item of [...wardrobe].reverse()) {   // newest first
@@ -718,22 +753,97 @@
       }
     }
 
-    $("add-form").addEventListener("submit", (e) => {
+    // ---------- Add by link: starts the "Add to wardrobe" GitHub Action directly ----------
+    // The key is a fine-grained GitHub token limited to this repo with "Actions: Read and
+    // write". It lives only in this browser's localStorage.
+    const KEY_STORE = "sa-github-key";
+    const WORKFLOW_API = "https://api.github.com/repos/" + REPO + "/actions/workflows/add-to-wardrobe.yml";
+    const getKey = () => localStorage.getItem(KEY_STORE) || "";
+    const ghHeaders = (key) => ({
+      Authorization: "Bearer " + key,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+    });
+    const GH_ERRORS = {
+      401: "GitHub didn't accept the key (wrong or expired). Make a new one and save it again.",
+      403: "The key can't run the job. It needs “Actions: Read and write” on ShoppingAgent.ca.",
+      404: "GitHub couldn't find the Add to wardrobe job. Check the key includes ShoppingAgent.ca and the workflow file is on main.",
+      422: "GitHub rejected the request. Check the link.",
+    };
+
+    function showConnected() {
+      const on = !!getKey();
+      $("connect-status").textContent = on ? "GitHub connected ✓" : "Connect GitHub (one-time setup)";
+      $("gh-forget").hidden = !on;
+      if (!on) $("connect").open = true;
+    }
+
+    $("connect-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const key = $("gh-key").value.trim();
+      const hint = $("connect-hint");
+      if (!key) { $("gh-key").focus(); return; }
+      hint.textContent = "Checking the key…";
+      try {
+        const res = await fetch(WORKFLOW_API, { headers: ghHeaders(key) });
+        if (!res.ok) { hint.textContent = GH_ERRORS[res.status] || "GitHub said HTTP " + res.status + "."; return; }
+        localStorage.setItem(KEY_STORE, key);
+        $("gh-key").value = "";
+        hint.textContent = "Connected. You can add links now.";
+        showConnected();
+        $("connect").open = false;
+        $("add-url").focus();
+      } catch (err) {
+        hint.textContent = "Couldn't reach GitHub (" + err.message + ").";
+      }
+    });
+
+    $("gh-forget").addEventListener("click", () => {
+      localStorage.removeItem(KEY_STORE);
+      $("connect-hint").textContent = "Key removed from this browser.";
+      showConnected();
+      $("gh-key").focus();
+    });
+
+    $("add-form").addEventListener("submit", async (e) => {
       e.preventDefault();
       const url = $("add-url").value.trim();
       const size = $("add-size").value.trim();
+      const hint = $("add-hint");
+      const button = e.submitter || $("add-form").querySelector("button");
       if (!isHttps(url)) {
-        $("add-hint").textContent = "Please paste a link that starts with https://";
+        hint.textContent = "Please paste a link that starts with https://";
         $("add-url").focus();
         return;
       }
-      const q = new URLSearchParams({ template: "add-to-wardrobe.yml", title: "Add to wardrobe", url });
-      if (size) q.set("size", size);
-      window.open("https://github.com/" + REPO + "/issues/new?" + q, "_blank", "noopener");
-      setPending([...getPending().filter((p) => p.url !== url), { url, at: Date.now() }]);
-      $("add-form").reset();
-      pollWhilePending(renderWardrobe());
+      const key = getKey();
+      if (!key) {
+        hint.textContent = "Connect GitHub first (one-time setup, below).";
+        $("connect").open = true;
+        $("gh-key").focus();
+        return;
+      }
+      button.disabled = true;
+      hint.textContent = "Sending…";
+      try {
+        const res = await fetch(WORKFLOW_API + "/dispatches", {
+          method: "POST",
+          headers: { ...ghHeaders(key), "Content-Type": "application/json" },
+          body: JSON.stringify({ ref: "main", inputs: { url, size } }),
+        });
+        if (!res.ok) { hint.textContent = GH_ERRORS[res.status] || "GitHub said HTTP " + res.status + "."; return; }
+        setPending([...getPending().filter((p) => p.url !== url), { url, at: Date.now() }]);
+        $("add-form").reset();
+        hint.textContent = "Adding… the card shows up here in 1–2 minutes.";
+        pollWhilePending(renderWardrobe());
+      } catch (err) {
+        hint.textContent = "Couldn't reach GitHub (" + err.message + ").";
+      } finally {
+        button.disabled = false;
+      }
     });
+
+    showConnected();
 
     // ---------- Wardrobe drawer open / close ----------
     const drawer = $("wardrobe-drawer");
