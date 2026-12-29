@@ -1,0 +1,26 @@
+{
+  "_readme": [
+    "Default matching settings for New Finds. Changes made in 'Match settings' on the site are saved in your browser only; edit this file to change the defaults.",
+    "Must-haves (items that fail are hidden): price_min / price_max (CAD, null = no limit); sizes (checked only when the store reports what is in stock; empty = any size); materials_avoid; brands_avoid; hide_unknown_material.",
+    "Nice-to-haves (add points): brands_like, colours_like and materials_like are added to whatever your wardrobe already shows.",
+    "Fibre names: cotton, linen, wool, cashmere, silk, polyester, nylon, elastane, viscose, lyocell, modal, acrylic, hemp, leather, alpaca, mohair.",
+    "score = brand*[brand you own/like] + style*[like an item you own, up to 2] + material*[fibre you like] + colour*[colour you wear] + size*[your size in stock] + price*[share of budget left]"
+  ],
+  "price_min": null,
+  "price_max": null,
+  "sizes": ["S", "M"],
+  "materials_like": [],
+  "materials_avoid": [],
+  "hide_unknown_material": false,
+  "brands_like": [],
+  "brands_avoid": [],
+  "colours_like": [],
+  "weights": {
+    "brand": 3,
+    "style": 2,
+    "material": 2,
+    "colour": 1,
+    "size": 1,
+    "price": 1
+  }
+}

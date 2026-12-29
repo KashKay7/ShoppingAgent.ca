@@ -230,6 +230,63 @@
       font-size: 0.75rem;
     }
 
+    .find .material { color: #555; font-size: 0.75rem; text-transform: capitalize; }
+    .find.miss { opacity: 0.6; }
+    .find .why li.no { background: #fbeceb; color: #7a1f1a; }
+
+    /* ---------- Match settings ---------- */
+    .settings {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin-bottom: 16px;
+    }
+
+    .settings summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+    .settings summary:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 2px; }
+
+    .settings fieldset {
+      border: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      align-items: center;
+    }
+
+    .settings legend { font-weight: 600; font-size: 0.9rem; padding: 0; margin-bottom: 6px; }
+    .settings label { font-size: 0.9rem; }
+    .settings label.row { display: block; width: 100%; }
+    .settings input[type="number"] { width: 7em; padding: 6px 8px; font: inherit; }
+    .settings .checks { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+    .settings .checks label { text-transform: capitalize; white-space: nowrap; }
+
+    .settings button,
+    .add-form button {
+      margin-top: 14px;
+      padding: 8px 14px;
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid #111;
+      border-radius: 8px;
+      background: #fff;
+      color: #111;
+      cursor: pointer;
+    }
+
+    .settings input:focus-visible,
+    .settings button:focus-visible,
+    .add-form input:focus-visible,
+    .add-form button:focus-visible {
+      outline: 3px solid #1a5fd0;
+      outline-offset: 2px;
+    }
+
+    .hint { color: #555; font-size: 0.8rem; font-weight: normal; }
+
     .container {
       max-width: 640px;
       width: 100%;
@@ -330,6 +387,35 @@
       font-size: 0.9rem;
     }
 
+    .card.pending .meta { color: #555; }
+    .card.pending .placeholder {
+      aspect-ratio: 3 / 4;
+      display: grid;
+      place-items: center;
+      background: #eee;
+      color: #555;
+      font-size: 0.8rem;
+    }
+
+    /* ---------- Add by link ---------- */
+    .add-form {
+      margin: 0 0 18px;
+      padding: 12px;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      background: #fafafa;
+    }
+
+    .add-form label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; }
+    .add-form .add-row { display: flex; gap: 6px; }
+    .add-form input { min-width: 0; padding: 8px; font: inherit; font-size: 0.9rem; border: 1px solid #ccc; border-radius: 6px; }
+    .add-form input[type="url"] { flex: 1; }
+    .add-form input[name="size"] { width: 4.5em; }
+    .add-form button { margin-top: 8px; background: #111; color: #fff; }
+    .add-form .hint { margin: 8px 0 0; }
+
+    .detail a { color: #1a5fd0; }
+
     /* ---------- Item detail popup ---------- */
     dialog {
       border: none;
@@ -404,6 +490,18 @@
         </div>
         <button class="drawer-close" id="wardrobe-close" type="button" aria-label="Close wardrobe">✕</button>
       </div>
+      <form class="add-form" id="add-form">
+        <label for="add-url">Add by link</label>
+        <div class="add-row">
+          <input id="add-url" name="url" type="url" required inputmode="url"
+                 placeholder="https://store.com/products/…" aria-describedby="add-hint" />
+          <input id="add-size" name="size" type="text" maxlength="10" placeholder="Size"
+                 aria-label="Size you own (optional)" />
+        </div>
+        <button type="submit">Add to wardrobe</button>
+        <p class="hint" id="add-hint">Opens a pre-filled GitHub form. Press “Create” there and the
+          card shows up here in about a minute.</p>
+      </form>
       <ul class="grid" id="wardrobe-grid"></ul>
     </aside>
 
@@ -441,6 +539,34 @@
           <h2 id="finds-heading">New Finds for You</h2>
           <p class="updated" id="finds-updated" aria-live="polite">Loading…</p>
         </div>
+        <details class="settings" id="match-settings">
+          <summary>Match settings</summary>
+          <form id="settings-form">
+            <fieldset>
+              <legend>Price (CAD)</legend>
+              <label>Min <input type="number" id="set-price-min" min="0" step="1" inputmode="numeric" /></label>
+              <label>Max <input type="number" id="set-price-max" min="0" step="1" inputmode="numeric" /></label>
+            </fieldset>
+            <fieldset>
+              <legend>My sizes <span class="hint">(none ticked = any size)</span></legend>
+              <div class="checks" id="set-sizes"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Materials I like</legend>
+              <div class="checks" id="set-mat-like"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Materials to avoid</legend>
+              <div class="checks" id="set-mat-avoid"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Other</legend>
+              <label class="row"><input type="checkbox" id="set-hide-unknown" /> Hide items whose material isn't listed</label>
+              <label class="row"><input type="checkbox" id="set-show-misses" /> Also show items that miss my must-haves</label>
+            </fieldset>
+            <button type="button" id="settings-reset">Reset to defaults</button>
+          </form>
+        </details>
         <div class="filters" role="group" aria-label="Filter by store" id="finds-filters"></div>
         <ul class="finds-grid" id="finds-grid"></ul>
       </section>
@@ -454,103 +580,166 @@
       <h3 id="item-title"></h3>
       <p id="item-desc"></p>
       <dl id="item-fields"></dl>
+      <p id="item-link"></p>
       <button class="close" id="item-close" type="button">Close</button>
     </div>
   </dialog>
 
   <script>
-    // Reads database/wardrobe.jsonl (one JSON item per line) and shows each item in the sidebar.
-    const DATA_URL = "database/wardrobe.jsonl";
-    const IMG_BASE = "database/";   // file_name in the JSON is relative to the database folder
+    // Data files (all relative to the site root)
+    const WARDROBE_URL = "database/wardrobe.jsonl";   // one JSON item per line
+    const FINDS_URL    = "database/products.json";    // refreshed daily by GitHub Actions
+    const PREFS_URL    = "database/preferences.json"; // default match settings
+    const IMG_BASE     = "database/";                 // file_name in wardrobe.jsonl is relative to database/
+    const REPO         = "KashKay7/ShoppingAgent.ca"; // where the "Add to wardrobe" issue form lives
 
-    const grid   = document.getElementById("wardrobe-grid");
-    const count  = document.getElementById("wardrobe-count");
-    const dialog = document.getElementById("item-dialog");
-
+    const $ = (id) => document.getElementById(id);
+    const el = (tag, cls, txt) => {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (txt != null) e.textContent = txt;
+      return e;
+    };
+    const isHttps = (u) => typeof u === "string" && u.startsWith("https://");
     const text = (v) => Array.isArray(v) ? (v.length ? v.join(", ") : "—") : (v ?? "—");
-    const title = (item) => [item.brand, item.subcategory].filter(Boolean).join(" · ");
+    const title = (item) => [item.brand, item.subcategory || item.name].filter(Boolean).join(" · ");
+    const money = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
+
+    // ===================================================================== My Wardrobe
+
+    const grid   = $("wardrobe-grid");
+    const count  = $("wardrobe-count");
+    const dialog = $("item-dialog");
+    let wardrobe = [];
 
     function showItem(item) {
-      const img = document.getElementById("item-img");
-      img.src = IMG_BASE + item.file_name;
+      const img = $("item-img");
+      img.hidden = !item.file_name;
+      if (item.file_name) img.src = IMG_BASE + item.file_name;
       img.alt = item.description || title(item);
-      document.getElementById("item-title").textContent = title(item);
-      document.getElementById("item-desc").textContent = item.description || "";
+      $("item-title").textContent = title(item);
+      $("item-desc").textContent = item.description || "";
 
       const fields = [
         ["Size", item.size], ["Fit", item.fit], ["Colour", item.color_primary],
-        ["Also", item.color_secondary], ["Pattern", item.pattern], ["Material", item.material],
+        ["Also", item.color_secondary], ["Pattern", item.pattern],
+        ["Material", item.material_text || item.material],
         ["Sleeves", item.sleeve_length], ["Season", item.season], ["Style", item.formality],
       ];
-      const dl = document.getElementById("item-fields");
+      const dl = $("item-fields");
       dl.replaceChildren();
-      for (const [label, value] of fields) {
-        const dt = document.createElement("dt"); dt.textContent = label;
-        const dd = document.createElement("dd"); dd.textContent = text(value);
-        dl.append(dt, dd);
+      for (const [label, value] of fields) dl.append(el("dt", "", label), el("dd", "", text(value)));
+
+      const link = $("item-link");
+      link.replaceChildren();
+      if (isHttps(item.source_url)) {
+        const a = el("a", "", "View on store site (opens in new tab)");
+        a.href = item.source_url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        link.append(a);
       }
       dialog.showModal();
     }
 
-    document.getElementById("item-close").addEventListener("click", () => dialog.close());
+    $("item-close").addEventListener("click", () => dialog.close());
     dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+
+    // Links submitted through "Add by link" that the GitHub Action hasn't added yet.
+    const PENDING_KEY = "sa-pending-adds";
+    const DAY_MS = 24 * 60 * 60 * 1000;
+    const getPending = () => { try { return JSON.parse(localStorage.getItem(PENDING_KEY)) || []; } catch { return []; } };
+    const setPending = (list) => localStorage.setItem(PENDING_KEY, JSON.stringify(list));
+
+    function renderWardrobe() {
+      const added = new Set(wardrobe.map((it) => it.source_url).filter(Boolean));
+      const pending = getPending().filter((p) => !added.has(p.url) && Date.now() - p.at < DAY_MS);
+      setPending(pending);
+
+      const n = wardrobe.length;
+      count.textContent = n + (n === 1 ? " item" : " items") + (pending.length ? " · " + pending.length + " being added" : "");
+      $("wardrobe-badge").textContent = "(" + n + ")";
+
+      grid.replaceChildren();
+      for (const p of pending) {
+        const li = el("li", "card pending");
+        let host = p.url;
+        try { host = new URL(p.url).hostname.replace(/^www\./, ""); } catch {}
+        li.append(el("div", "placeholder", "Adding…"),
+                  el("div", "meta", "From " + host));
+        grid.append(li);
+      }
+      for (const item of [...wardrobe].reverse()) {   // newest first
+        const li = el("li", "card");
+        const btn = el("button");
+        btn.type = "button";
+        btn.setAttribute("aria-label", "View details: " + (item.description || title(item)));
+        btn.addEventListener("click", () => showItem(item));
+
+        const img = el("img");
+        if (item.file_name) img.src = IMG_BASE + item.file_name;
+        img.alt = "";            // the button's label already describes the item
+        img.loading = "lazy";
+
+        const meta = el("div", "meta");
+        meta.append(
+          el("div", "brand", [item.brand, item.size].filter(Boolean).join(" · ")),
+          el("div", "type", [item.color_primary, item.subcategory].filter(Boolean).join(" ")),
+        );
+        btn.append(img, meta);
+        li.append(btn);
+        grid.append(li);
+      }
+      return pending.length;
+    }
 
     async function loadWardrobe() {
       try {
-        const res = await fetch(DATA_URL, { cache: "no-cache" });
+        const res = await fetch(WARDROBE_URL, { cache: "no-cache" });
         if (!res.ok) throw new Error("HTTP " + res.status);
-        const items = (await res.text())
-          .split("\n")
-          .filter((line) => line.trim())
-          .map((line) => JSON.parse(line));
-
-        count.textContent = items.length + (items.length === 1 ? " item" : " items");
-        document.getElementById("wardrobe-badge").textContent = "(" + items.length + ")";
-
-        for (const item of items) {
-          const li = document.createElement("li");
-          li.className = "card";
-
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.setAttribute("aria-label", "View details: " + (item.description || title(item)));
-          btn.addEventListener("click", () => showItem(item));
-
-          const img = document.createElement("img");
-          img.src = IMG_BASE + item.file_name;
-          img.alt = "";            // the button's label already describes the item
-          img.loading = "lazy";
-
-          const meta = document.createElement("div");
-          meta.className = "meta";
-          const brand = document.createElement("div");
-          brand.className = "brand";
-          brand.textContent = [item.brand, item.size].filter(Boolean).join(" · ");
-          const type = document.createElement("div");
-          type.className = "type";
-          type.textContent = [item.color_primary, item.subcategory].filter(Boolean).join(" ");
-          meta.append(brand, type);
-
-          btn.append(img, meta);
-          li.append(btn);
-          grid.append(li);
-        }
+        wardrobe = (await res.text()).split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l));
+        return renderWardrobe();
       } catch (err) {
-        count.textContent = "";
-        const msg = document.createElement("p");
-        msg.className = "message";
-        msg.textContent = "Couldn't load your wardrobe (" + err.message + ").";
-        grid.replaceWith(msg);
+        count.textContent = "Couldn't load your wardrobe (" + err.message + ").";
+        return 0;
       }
     }
 
-    loadWardrobe();
+    // While links are being added, check again every 30 s so the new card appears by itself.
+    let pollTimer = null;
+    function pollWhilePending(pendingCount) {
+      if (pendingCount && !pollTimer) {
+        pollTimer = setInterval(async () => {
+          if (document.hidden) return;
+          const left = await loadWardrobe();
+          rescore();
+          if (!left) { clearInterval(pollTimer); pollTimer = null; }
+        }, 30000);
+      }
+    }
+
+    $("add-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const url = $("add-url").value.trim();
+      const size = $("add-size").value.trim();
+      if (!isHttps(url)) {
+        $("add-hint").textContent = "Please paste a link that starts with https://";
+        $("add-url").focus();
+        return;
+      }
+      const q = new URLSearchParams({ template: "add-to-wardrobe.yml", title: "Add to wardrobe", url });
+      if (size) q.set("size", size);
+      window.open("https://github.com/" + REPO + "/issues/new?" + q, "_blank", "noopener");
+      setPending([...getPending().filter((p) => p.url !== url), { url, at: Date.now() }]);
+      $("add-form").reset();
+      pollWhilePending(renderWardrobe());
+    });
 
     // ---------- Wardrobe drawer open / close ----------
-    const drawer = document.getElementById("wardrobe-drawer");
-    const toggle = document.getElementById("wardrobe-toggle");
-    const scrim  = document.getElementById("wardrobe-scrim");
-    const closeBtn = document.getElementById("wardrobe-close");
+    const drawer = $("wardrobe-drawer");
+    const toggle = $("wardrobe-toggle");
+    const scrim  = $("wardrobe-scrim");
+    const closeBtn = $("wardrobe-close");
 
     function openDrawer() {
       drawer.classList.add("open");
@@ -575,55 +764,243 @@
       if (e.key === "Escape" && drawer.classList.contains("open") && !dialog.open) closeDrawer();
     });
 
-    // ---------- New Finds ----------
-    const FINDS_URL = "database/products.json";
-    const findsGrid = document.getElementById("finds-grid");
-    const findsUpdated = document.getElementById("finds-updated");
-    const filters = document.getElementById("finds-filters");
-    const money = new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD" });
-    const isHttps = (u) => typeof u === "string" && u.startsWith("https://");
+    // ======================================================================== Matching
+    //
+    // Must-haves (price range, sizes, materials/brands to avoid) hide an item.
+    // Nice-to-haves add points:
+    //   score = brand  × [a brand you own or like]
+    //         + style  × [looks like something you own, counted up to twice]
+    //         + material × [a fibre you like]
+    //         + colour × [a colour you wear or like]
+    //         + size   × [your size in stock]
+    //         + price  × [share of your max budget left over, 0–1]
+    // Weights live in database/preferences.json.
 
-    function renderFinds(products, store) {
+    const FIBRES = {
+      cotton: ["cotton"], linen: ["linen", "flax"], wool: ["wool", "woolen", "woollen", "merino", "lambswool"],
+      cashmere: ["cashmere"], silk: ["silk"], polyester: ["polyester"], nylon: ["nylon", "polyamide"],
+      elastane: ["elastane", "spandex", "lycra"], viscose: ["viscose", "rayon"], lyocell: ["lyocell", "tencel"],
+      modal: ["modal"], acrylic: ["acrylic"], hemp: ["hemp"], leather: ["leather"], alpaca: ["alpaca"], mohair: ["mohair"],
+    };
+    const FIBRE_OPTIONS = ["cotton", "linen", "wool", "cashmere", "silk", "polyester", "nylon", "elastane", "viscose", "lyocell", "acrylic"];
+    const SIZE_OPTIONS = ["XS", "S", "M", "L", "XL", "XXL"];
+    const SIZE_ALIASES = { SMALL: "S", MEDIUM: "M", LARGE: "L", XLARGE: "XL", "X-LARGE": "XL", "2XL": "XXL", XXLARGE: "XXL", "XX-LARGE": "XXL" };
+    const STOP = new Set(["shirt", "top", "up", "down", "button", "solid", "cotton", "multi", "regular", "long",
+      "short", "block", "with", "and", "the", "dark", "medium", "light", "none"]);
+    const DEFAULTS = {
+      price_min: null, price_max: null, sizes: [], materials_like: [], materials_avoid: [],
+      hide_unknown_material: false, brands_like: [], brands_avoid: [], colours_like: [],
+      weights: { brand: 3, style: 2, material: 2, colour: 1, size: 1, price: 1 },
+    };
+
+    const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+    const wordsOf = (s) => (String(s ?? "").toLowerCase().match(/[a-z][a-z-]+/g) || []).filter((w) => !STOP.has(w));
+    const sizeKey = (s) => { const k = String(s).trim().toUpperCase(); return SIZE_ALIASES[k] || k; };
+    const hasWord = (haystack, w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(haystack);
+    function fibresIn(textOrList) {
+      const t = (Array.isArray(textOrList) ? textOrList.join(" ") : String(textOrList ?? "")).toLowerCase();
+      return Object.keys(FIBRES).filter((f) => FIBRES[f].some((w) => hasWord(t, w)));
+    }
+
+    // What your wardrobe (plus your "like" lists) says about your taste.
+    function profile(items, s) {
+      const brands = new Map(), styles = new Map(), colours = new Set(), materials = new Set(s.materials_like);
+      for (const b of s.brands_like) brands.set(norm(b), "Brand you like (" + b + ")");
+      for (const c of s.colours_like) wordsOf(c).forEach((w) => colours.add(w));
+      for (const it of items) {
+        const label = [it.brand, it.subcategory].filter(Boolean).join(" ");
+        if (it.brand) brands.set(norm(it.brand), "Brand you own (" + it.brand + ")");
+        for (const src of [it.subcategory, it.pattern, ...[].concat(it.material || [])])
+          for (const w of wordsOf(src)) if (!styles.has(w)) styles.set(w, label);
+        wordsOf(it.color_primary).forEach((w) => colours.add(w));
+        fibresIn(it.material || it.material_text).forEach((f) => materials.add(f));
+      }
+      return { brands, styles, colours, materials };
+    }
+
+    function score(p, prof, s) {
+      const w = { ...DEFAULTS.weights, ...s.weights };
+      let pts = 0;
+      const why = [], miss = [];
+
+      // ---- must-haves
+      if (p.price != null && s.price_max != null && p.price > s.price_max) miss.push("Over " + money.format(s.price_max));
+      if (p.price != null && s.price_min != null && p.price < s.price_min) miss.push("Under " + money.format(s.price_min));
+      const stock = (p.sizes_in_stock || []).map(sizeKey);
+      const mySizes = s.sizes.map(sizeKey).filter((z) => stock.includes(z));
+      if (stock.length && s.sizes.length && !mySizes.length) miss.push("Not in your size");
+      const fib = p.material || [];
+      const bad = fib.filter((f) => s.materials_avoid.includes(f));
+      if (bad.length) miss.push("Has " + bad.join(", "));
+      if (!fib.length && s.hide_unknown_material) miss.push("Material not listed");
+      if (p.brand && s.brands_avoid.some((b) => norm(b) === norm(p.brand))) miss.push("Brand you avoid");
+
+      // ---- nice-to-haves
+      const brandWhy = p.brand && prof.brands.get(norm(p.brand));
+      if (brandWhy) { pts += w.brand; why.push(brandWhy); }
+
+      const name = String(p.name || "").toLowerCase();
+      const liked = [];
+      for (const [k, label] of prof.styles) if (!liked.includes(label) && hasWord(name, k)) liked.push(label);
+      for (const label of liked.slice(0, 2)) { pts += w.style; why.push("Like your " + label); }
+
+      const likedFib = fib.filter((f) => prof.materials.has(f));
+      if (likedFib.length) { pts += w.material; why.push("Material you like (" + likedFib.join(", ") + ")"); }
+
+      const colourText = name + " " + (p.colors || []).join(" ").toLowerCase();
+      const col = [...prof.colours].find((c) => hasWord(colourText, c));
+      if (col) { pts += w.colour; why.push("Colour you wear (" + col + ")"); }
+
+      if (mySizes.length) { pts += w.size; why.push("Your size in stock (" + mySizes.join(", ") + ")"); }
+
+      if (p.price != null && s.price_max) {
+        const left = 1 - p.price / s.price_max;
+        if (left > 0) {
+          pts += w.price * left;
+          if (left >= 0.25) why.push(Math.round(left * 100) + "% under budget");
+        }
+      }
+      return { score: pts, why, miss };
+    }
+
+    // ====================================================================== Settings UI
+
+    const SETTINGS_KEY = "sa-match-settings-v1";
+    let defaults = DEFAULTS;
+    let settings = DEFAULTS;
+
+    function checkboxes(container, options, checked, onChange) {
+      container.replaceChildren();
+      for (const opt of options) {
+        const label = el("label");
+        const box = el("input");
+        box.type = "checkbox";
+        box.value = opt;
+        box.checked = checked.includes(opt);
+        box.addEventListener("change", onChange);
+        label.append(box, " " + opt);
+        container.append(label);
+      }
+    }
+    const ticked = (container) => [...container.querySelectorAll("input:checked")].map((b) => b.value);
+    const numOrNull = (v) => (v === "" || isNaN(Number(v)) ? null : Number(v));
+
+    function fillSettingsForm() {
+      $("set-price-min").value = settings.price_min ?? "";
+      $("set-price-max").value = settings.price_max ?? "";
+      const sizeOpts = [...new Set([...SIZE_OPTIONS, ...settings.sizes.map(sizeKey)])];
+      checkboxes($("set-sizes"), sizeOpts, settings.sizes.map(sizeKey), readSettingsForm);
+      const fibOpts = [...new Set([...FIBRE_OPTIONS, ...settings.materials_like, ...settings.materials_avoid])];
+      checkboxes($("set-mat-like"), fibOpts, settings.materials_like, readSettingsForm);
+      checkboxes($("set-mat-avoid"), fibOpts, settings.materials_avoid, readSettingsForm);
+      $("set-hide-unknown").checked = !!settings.hide_unknown_material;
+    }
+
+    function readSettingsForm() {
+      settings = {
+        ...settings,
+        price_min: numOrNull($("set-price-min").value),
+        price_max: numOrNull($("set-price-max").value),
+        sizes: ticked($("set-sizes")),
+        materials_like: ticked($("set-mat-like")),
+        materials_avoid: ticked($("set-mat-avoid")),
+        hide_unknown_material: $("set-hide-unknown").checked,
+      };
+      const { weights, ...saved } = settings;   // weights only come from preferences.json
+      localStorage.setItem(SETTINGS_KEY, JSON.stringify(saved));
+      rescore();
+    }
+
+    $("set-price-min").addEventListener("input", readSettingsForm);
+    $("set-price-max").addEventListener("input", readSettingsForm);
+    $("set-hide-unknown").addEventListener("change", readSettingsForm);
+    $("set-show-misses").addEventListener("change", () => rescore());
+    $("settings-reset").addEventListener("click", () => {
+      localStorage.removeItem(SETTINGS_KEY);
+      settings = defaults;
+      fillSettingsForm();
+      rescore();
+    });
+
+    async function loadSettings() {
+      try {
+        const res = await fetch(PREFS_URL, { cache: "no-cache" });
+        if (res.ok) {
+          const file = await res.json();
+          defaults = { ...DEFAULTS, ...file, weights: { ...DEFAULTS.weights, ...(file.weights || {}) } };
+        }
+      } catch { /* fall back to built-in defaults */ }
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(SETTINGS_KEY)) || {}; } catch {}
+      settings = { ...defaults, ...saved, weights: defaults.weights };
+      fillSettingsForm();
+    }
+
+    // ======================================================================== New Finds
+
+    const findsGrid = $("finds-grid");
+    const findsUpdated = $("finds-updated");
+    const filters = $("finds-filters");
+    let products = [];
+    let updatedText = "";
+    let currentStore = "All";
+
+    function rescore() {
+      if (!products.length) return;
+      const prof = profile(wardrobe, settings);
+      for (const p of products) p.match = score(p, prof, settings);
+      products.sort((a, b) =>
+        (a.match.miss.length > 0) - (b.match.miss.length > 0) ||
+        b.match.score - a.match.score ||
+        String(b.first_seen).localeCompare(String(a.first_seen)));
+      renderFinds();
+    }
+
+    function renderFinds() {
+      const showMisses = $("set-show-misses").checked;
+      const inStore = currentStore === "All" ? products : products.filter((p) => p.store === currentStore);
+      const hits = inStore.filter((p) => !p.match.miss.length);
+      const shown = showMisses ? inStore : hits;
+      const hidden = inStore.length - hits.length;
+      findsUpdated.textContent = hits.length + " match" + (hits.length === 1 ? "" : "es") +
+        (hidden ? " · " + hidden + (showMisses ? " miss your must-haves" : " hidden by your settings") : "") +
+        updatedText;
+
       findsGrid.replaceChildren();
-      const shown = store === "All" ? products : products.filter((p) => p.store === store);
       for (const p of shown) {
         if (!isHttps(p.url)) continue;
-        const li = document.createElement("li");
-        li.className = "find";
-
-        const a = document.createElement("a");
+        const li = el("li", p.match.miss.length ? "find miss" : "find");
+        const a = el("a");
         a.href = p.url;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.setAttribute("aria-label",
-          [p.brand, p.name, p.price != null ? money.format(p.price) : "", "at " + p.store, "(opens in new tab)"]
+          [p.brand, p.name, p.price != null ? money.format(p.price) : "", "at " + p.store,
+           p.match.miss.length ? "misses: " + p.match.miss.join(", ") : "", "(opens in new tab)"]
             .filter(Boolean).join(", "));
 
-        const img = document.createElement("img");
+        const img = el("img");
         if (isHttps(p.image)) img.src = p.image;
         img.alt = "";
         img.loading = "lazy";
         img.referrerPolicy = "no-referrer";
 
-        const info = document.createElement("div");
-        info.className = "info";
-        const line = (cls, txt) => { const d = document.createElement("div"); d.className = cls; d.textContent = txt; return d; };
+        const info = el("div", "info");
         info.append(
-          line("store", p.store),
-          line("brand", p.brand || ""),
-          line("name", p.name),
-          line("price", p.price != null ? money.format(p.price) : "See price"),
+          el("div", "store", p.store),
+          el("div", "brand", p.brand || ""),
+          el("div", "name", p.name),
+          el("div", "price", p.price != null ? money.format(p.price) : "See price"),
         );
+        if ((p.material || []).length) info.append(el("div", "material", p.material.join(", ")));
 
-        const reasons = (p.match && p.match.reasons) || [];
+        const reasons = [...p.match.miss.map((r) => [r, "no"]), ...p.match.why.map((r) => [r, ""])];
         if (reasons.length) {
-          const ul = document.createElement("ul");
-          ul.className = "why";
+          const ul = el("ul", "why");
           ul.setAttribute("aria-label", "Why it matches");
-          for (const r of reasons) { const li2 = document.createElement("li"); li2.textContent = r; ul.append(li2); }
+          for (const [r, cls] of reasons) ul.append(el("li", cls, r));
           info.append(ul);
         }
-
         a.append(img, info);
         li.append(a);
         findsGrid.append(li);
@@ -635,31 +1012,32 @@
         const res = await fetch(FINDS_URL, { cache: "no-cache" });
         if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
-        const products = data.products || [];
-
+        products = data.products || [];
         const when = data.updated ? new Date(data.updated).toLocaleString("en-CA", { dateStyle: "medium", timeStyle: "short" }) : "";
-        findsUpdated.textContent = products.length + " items" + (when ? " · updated " + when : "");
+        updatedText = when ? " · updated " + when : "";
 
-        const stores = ["All", ...new Set(products.map((p) => p.store))];
-        for (const s of stores) {
-          const b = document.createElement("button");
+        for (const s of ["All", ...new Set(products.map((p) => p.store))]) {
+          const b = el("button", "", s);
           b.type = "button";
-          b.textContent = s;
           b.setAttribute("aria-pressed", s === "All" ? "true" : "false");
           b.addEventListener("click", () => {
             for (const other of filters.children) other.setAttribute("aria-pressed", "false");
             b.setAttribute("aria-pressed", "true");
-            renderFinds(products, s);
+            currentStore = s;
+            renderFinds();
           });
           filters.append(b);
         }
-        renderFinds(products, "All");
       } catch (err) {
         findsUpdated.textContent = "Couldn't load new finds (" + err.message + ").";
       }
     }
 
-    loadFinds();
+    // Wardrobe, settings and products all feed the match score, so load them together.
+    Promise.all([loadWardrobe(), loadSettings(), loadFinds()]).then(([pendingCount]) => {
+      rescore();
+      pollWhilePending(pendingCount);
+    });
   </script>
 </body>
 </html>
