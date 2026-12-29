@@ -37,5 +37,10 @@ jobs:
             echo "No changes today."
           else
             git commit -m "Daily product refresh $(date -u +%Y-%m-%d)"
-            git push
+            # An "Add to wardrobe" run may have pushed meanwhile; rebase on top of it.
+            for i in 1 2 3; do
+              git pull --rebase --quiet && git push && exit 0
+              sleep 5
+            done
+            exit 1
           fi
