@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:20:12+00:00",
+ "updated": "2027-01-01T18:39:41+00:00",
  "stores": {
   "Kotn": {
    "ok": true,
@@ -15,6 +15,105 @@
   }
  },
  "products": [
+  {
+   "id": "SSENSE:885427555",
+   "store": "SSENSE",
+   "brand": "Miu Miu",
+   "name": "Blue Flannel Shirt",
+   "price": 1830.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/miu-miu/blue-flannel-shirt/885427555",
+   "image": "https://img.ssensemedia.com/images/271838M192001_1/miu-miu-blue-flannel-shirt.jpg",
+   "colors": [],
+   "material": [],
+   "material_text": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "SSENSE:898061980",
+   "store": "SSENSE",
+   "brand": "C.P. Company",
+   "name": "Blue Organic Cotton Gabardine Overshirt",
+   "price": 535.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/cp-company/blue-organic-cotton-gabardine-overshirt/898061980",
+   "image": "https://img.ssensemedia.com/images/271357M192004_1/cp-company-blue-organic-cotton-gabardine-overshirt.jpg",
+   "colors": [],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "from product name",
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "SSENSE:831131960",
+   "store": "SSENSE",
+   "brand": "C.P. Company",
+   "name": "Taupe Organic Cotton Gabardine Overshirt",
+   "price": 535.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/cp-company/taupe-organic-cotton-gabardine-overshirt/831131960",
+   "image": "https://img.ssensemedia.com/images/271357M192003_1/cp-company-taupe-organic-cotton-gabardine-overshirt.jpg",
+   "colors": [],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "from product name",
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "SSENSE:924634668",
+   "store": "SSENSE",
+   "brand": "AMIRI",
+   "name": "Black Bandana Skater Knit Shirt",
+   "price": 1420.0,
+   "currency": "CAD",
+   "url": "https://www.ssense.com/en-ca/men/product/amiri/black-bandana-skater-knit-shirt/924634668",
+   "image": "https://img.ssensemedia.com/images/271886M192022_1/amiri-black-bandana-skater-knit-shirt.jpg",
+   "colors": [],
+   "material": [],
+   "material_text": null,
+   "category": null,
+   "sizes_in_stock": [],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20023892",
+   "store": "Harry Rosen",
+   "brand": "Brunello Cucinelli",
+   "name": "Cotton Shirt",
+   "price": 595.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/brunello-cucinelli-cotton-shirt-20023892",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20023892?w=600",
+   "colors": [
+    "White"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "L",
+    "M",
+    "XS",
+    "S"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
   {
    "id": "Kotn:15401818849648",
    "store": "Kotn",
@@ -38,7 +137,7 @@
     "XL"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:176024551",
@@ -55,7 +154,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:77099098",
@@ -72,7 +171,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:365109634",
@@ -89,7 +188,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:152781432",
@@ -106,7 +205,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:128461845",
@@ -125,7 +224,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:495079437",
@@ -142,7 +241,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:44416442",
@@ -159,7 +258,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:947810547",
@@ -176,7 +275,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:734099568",
@@ -193,7 +292,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:224320999",
@@ -210,7 +309,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:559961229",
@@ -227,7 +326,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206675775856",
@@ -252,31 +351,7 @@
     "XL"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Kotn:15206671122800",
-   "store": "Kotn",
-   "brand": "Kotn",
-   "name": "Men's Relaxed Flannel Shirt in Pitch Navy/Birch Stripe",
-   "price": 168.0,
-   "currency": "CAD",
-   "url": "https://kotn.com/products/mens-relaxed-flannel-shirt-in-pitch-navy-birch-stripe",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RELAXED_FLANNEL_SHIRT_PITCH_NAVY_BIRCH_STRIPE_02.jpg?v=1790026656",
-   "colors": [],
-   "material": [
-    "cotton",
-    "wool"
-   ],
-   "material_text": "from product name",
-   "category": null,
-   "sizes_in_stock": [
-    "XS",
-    "L",
-    "XL"
-   ],
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206670958960",
@@ -298,7 +373,7 @@
     "L"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222347694448",
@@ -323,7 +398,7 @@
     "XL"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:755532123",
@@ -340,7 +415,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:980242456",
@@ -357,7 +432,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:915825048",
@@ -374,7 +449,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:182973171",
@@ -391,34 +466,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20191890047",
-   "store": "Harry Rosen",
-   "brand": "Etro",
-   "name": "Roma Paisley Stretch-Cotton Shirt ",
-   "price": 296.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/etro-roma-paisley-stretch-cotton-shirt-20191890047",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20191890047?w=600",
-   "colors": [
-    "Dark Blue"
-   ],
-   "material": [
-    "cotton",
-    "elastane"
-   ],
-   "material_text": "97% cotton, 3% elastane",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "42",
-    "39",
-    "43",
-    "41"
-   ],
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20184733170",
@@ -445,7 +493,58 @@
     "M"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20191890047",
+   "store": "Harry Rosen",
+   "brand": "Etro",
+   "name": "Roma Paisley Stretch-Cotton Shirt ",
+   "price": 296.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/etro-roma-paisley-stretch-cotton-shirt-20191890047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191890047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": [
+    "cotton",
+    "elastane"
+   ],
+   "material_text": "97% cotton, 3% elastane",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "42",
+    "39",
+    "43",
+    "41"
+   ],
+   "first_seen": "2026-12-30",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Kotn:15206671122800",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Relaxed Flannel Shirt in Pitch Navy/Birch Stripe",
+   "price": 168.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-relaxed-flannel-shirt-in-pitch-navy-birch-stripe",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RELAXED_FLANNEL_SHIRT_PITCH_NAVY_BIRCH_STRIPE_02.jpg?v=1790026656",
+   "colors": [],
+   "material": [
+    "cotton",
+    "wool"
+   ],
+   "material_text": "from product name",
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "L",
+    "XL"
+   ],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-31"
   },
   {
    "id": "SSENSE:222462271",
@@ -464,7 +563,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:644570236",
@@ -483,7 +582,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:869318573",
@@ -500,7 +599,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:771953176",
@@ -519,7 +618,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:604784073",
@@ -536,7 +635,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:969780136",
@@ -553,7 +652,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:810713542",
@@ -572,7 +671,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:196738072",
@@ -589,7 +688,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:626069509",
@@ -606,7 +705,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:281042864",
@@ -623,7 +722,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:460983432",
@@ -640,7 +739,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20175105070",
@@ -667,7 +766,59 @@
     "L"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20203244047",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Peached Poplin Shirt",
+   "price": 280.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203244047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20203244047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XS",
+    "XXL",
+    "S",
+    "XL",
+    "L",
+    "M"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20200695038",
+   "store": "Harry Rosen",
+   "brand": "Reigning Champ",
+   "name": "Keeper Cotton Chino Twill Overshirt",
+   "price": 188.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/reigning-champ-keeper-cotton-chino-twill-overshirt-20200695038",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20200695038?w=600",
+   "colors": [
+    "Olive"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-29",
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20203209047",
@@ -696,19 +847,19 @@
     "XS"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
-   "id": "Harry Rosen:20200695038",
+   "id": "Harry Rosen:20188799009",
    "store": "Harry Rosen",
-   "brand": "Reigning Champ",
-   "name": "Keeper Cotton Chino Twill Overshirt",
-   "price": 188.0,
+   "brand": "Emanuel Berg",
+   "name": "Fine Corduroy Shirt ",
+   "price": 207.99,
    "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/reigning-champ-keeper-cotton-chino-twill-overshirt-20200695038",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20200695038?w=600",
+   "url": "https://www.harryrosen.com/en/product/emanuel-berg-fine-corduroy-shirt-20188799009",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20188799009?w=600",
    "colors": [
-    "Olive"
+    "Burgundy"
    ],
    "material": [
     "cotton"
@@ -716,39 +867,13 @@
    "material_text": "100% cotton",
    "category": "Clothing > Casual Wear > Casual Shirts",
    "sizes_in_stock": [
-    "M",
-    "L"
+    "43",
+    "40",
+    "42",
+    "44"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20203244047",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Peached Poplin Shirt",
-   "price": 280.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203244047",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20203244047?w=600",
-   "colors": [
-    "Dark Blue"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XS",
-    "XXL",
-    "S",
-    "XL",
-    "L",
-    "M"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20193594067",
@@ -777,33 +902,7 @@
     "XL"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20188799009",
-   "store": "Harry Rosen",
-   "brand": "Emanuel Berg",
-   "name": "Fine Corduroy Shirt ",
-   "price": 207.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/emanuel-berg-fine-corduroy-shirt-20188799009",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20188799009?w=600",
-   "colors": [
-    "Burgundy"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "43",
-    "40",
-    "42",
-    "44"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20193039075",
@@ -827,7 +926,7 @@
     "S"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20185541047",
@@ -854,7 +953,7 @@
     "L"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15564730859888",
@@ -906,7 +1005,7 @@
     "XXL"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20193588047",
@@ -933,7 +1032,7 @@
     "M"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15190019572080",
@@ -958,7 +1057,7 @@
     "XL"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20175141041",
@@ -985,7 +1084,7 @@
     "M"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20177730047",
@@ -1009,7 +1108,7 @@
     "M"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20193609075",
@@ -1095,31 +1194,6 @@
    }
   },
   {
-   "id": "Harry Rosen:20189487075",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Denim Western Shirt",
-   "price": 246.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-denim-western-shirt-20189487075",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189487075?w=600",
-   "colors": [
-    "Black"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "S",
-    "XS",
-    "M"
-   ],
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "Harry Rosen:20183968075",
    "store": "Harry Rosen",
    "brand": "Burberry",
@@ -1143,7 +1217,32 @@
     "M"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20189487075",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Denim Western Shirt",
+   "price": 246.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-denim-western-shirt-20189487075",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189487075?w=600",
+   "colors": [
+    "Black"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XS",
+    "M"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20180827180",
@@ -1170,7 +1269,7 @@
     "XL"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20185528046",
@@ -1313,7 +1412,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222331015536",
@@ -1337,7 +1436,7 @@
     "L"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206676529520",
@@ -1362,7 +1461,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222328525168",
@@ -1387,7 +1486,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15456372228464",
@@ -1412,7 +1511,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15456374292848",
@@ -1437,7 +1536,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15456373145968",
@@ -1462,7 +1561,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222345433456",
@@ -1487,7 +1586,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222300508528",
@@ -1512,7 +1611,29 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Kotn:15222299591024",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Hamatah Sweater in Birch Melange",
+   "price": 148.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-hamatah-sweater-in-birch-melange",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_BIRCH_MELANGE_02.jpg?v=1792787989",
+   "colors": [],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% Egyptian Cotton",
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222121169264",
@@ -1537,7 +1658,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206663946608",
@@ -1561,7 +1682,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206663913840",
@@ -1586,7 +1707,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15190002368880",
@@ -1613,7 +1734,7 @@
     "36"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15288189714800",
@@ -1637,30 +1758,31 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
-   "id": "Kotn:14856230568304",
+   "id": "Kotn:15222301622640",
    "store": "Kotn",
    "brand": "Kotn",
-   "name": "Men's Rib Crewneck Sweater in Dark Taupe/Oat Melange",
-   "price": 168.0,
+   "name": "Men's Hamatah Sweater in Cherry Red",
+   "price": 148.0,
    "currency": "CAD",
-   "url": "https://kotn.com/products/mens-rib-crewneck-sweater-in-dark-taupe-oat-melange",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RIB_CREWNECK_SWEATER_DARK_TAUPE_OAT_MELANGE_02_d91496a5-76ad-4171-858e-f4bc8425ddec.jpg?v=1790103754",
+   "url": "https://kotn.com/products/mens-hamatah-sweater-in-cherry-red",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_CHERRY_RED_02.jpg?v=1790097900",
    "colors": [],
    "material": [
     "cotton"
    ],
-   "material_text": "100% Egyptian cotton",
+   "material_text": "100% Egyptian Cotton",
    "category": null,
    "sizes_in_stock": [
-    "XS",
     "S",
-    "L"
+    "M",
+    "L",
+    "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15222119760240",
@@ -1683,7 +1805,7 @@
     "M"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15253421130096",
@@ -1708,7 +1830,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15253988835696",
@@ -1733,7 +1855,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206674563440",
@@ -1758,7 +1880,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15190022127984",
@@ -1783,7 +1905,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206675841392",
@@ -1808,7 +1930,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206670991728",
@@ -1827,13 +1949,12 @@
    "category": null,
    "sizes_in_stock": [
     "XS",
-    "S",
     "M",
     "L",
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206675153264",
@@ -1859,7 +1980,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Kotn:15206675186032",
@@ -1884,7 +2005,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "Harry Rosen:20199368040",
@@ -1908,6 +2029,29 @@
     "L",
     "XL",
     "S"
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Kotn:14856230568304",
+   "store": "Kotn",
+   "brand": "Kotn",
+   "name": "Men's Rib Crewneck Sweater in Dark Taupe/Oat Melange",
+   "price": 168.0,
+   "currency": "CAD",
+   "url": "https://kotn.com/products/mens-rib-crewneck-sweater-in-dark-taupe-oat-melange",
+   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_RIB_CREWNECK_SWEATER_DARK_TAUPE_OAT_MELANGE_02_d91496a5-76ad-4171-858e-f4bc8425ddec.jpg?v=1790103754",
+   "colors": [],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% Egyptian cotton",
+   "category": null,
+   "sizes_in_stock": [
+    "XS",
+    "S",
+    "L"
    ],
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-31"
@@ -1936,31 +2080,6 @@
    ],
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-30"
-  },
-  {
-   "id": "Kotn:15222299591024",
-   "store": "Kotn",
-   "brand": "Kotn",
-   "name": "Men's Hamatah Sweater in Birch Melange",
-   "price": 148.0,
-   "currency": "CAD",
-   "url": "https://kotn.com/products/mens-hamatah-sweater-in-birch-melange",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_BIRCH_MELANGE_02.jpg?v=1792787989",
-   "colors": [],
-   "material": null,
-   "category": null,
-   "sizes_in_stock": [
-    "XS",
-    "S"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (S)"
-    ]
-   }
   },
   {
    "id": "Kotn:15190026027376",
@@ -2018,33 +2137,6 @@
    }
   },
   {
-   "id": "Kotn:15222301622640",
-   "store": "Kotn",
-   "brand": "Kotn",
-   "name": "Men's Hamatah Sweater in Cherry Red",
-   "price": 148.0,
-   "currency": "CAD",
-   "url": "https://kotn.com/products/mens-hamatah-sweater-in-cherry-red",
-   "image": "https://cdn.shopify.com/s/files/1/0932/1356/files/MENS_HAMATAH_SWEATER_CHERRY_RED_02.jpg?v=1790097900",
-   "colors": [],
-   "material": null,
-   "category": null,
-   "sizes_in_stock": [
-    "S",
-    "M",
-    "L",
-    "XL"
-   ],
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29",
-   "match": {
-    "score": 1,
-    "reasons": [
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
    "id": "Kotn:15222334980464",
    "store": "Kotn",
    "brand": "Kotn",
@@ -2065,6 +2157,256 @@
     "score": 0,
     "reasons": []
    }
+  },
+  {
+   "id": "Harry Rosen:20189439040",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Solid Flannel Shirt",
+   "price": 220.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-solid-flannel-shirt-20189439040",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189439040?w=600",
+   "colors": [
+    "Dark Green"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "3XL",
+    "M",
+    "S",
+    "4XL",
+    "XL",
+    "XXL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20189557046",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Stretch Denim Shirt",
+   "price": 246.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-stretch-denim-shirt-20189557046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189557046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": [
+    "cotton",
+    "elastane"
+   ],
+   "material_text": "98% cotton, 2% elastane",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XS",
+    "XL",
+    "S",
+    "L",
+    "M",
+    "XXL",
+    "3XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20189578066",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Houndstooth Check Flannel Shirt",
+   "price": 295.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-houndstooth-check-flannel-shirt-20189578066",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189578066?w=600",
+   "colors": [
+    "Light Brown"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "L",
+    "M",
+    "3XL",
+    "XS",
+    "4XL",
+    "XXL",
+    "S",
+    "XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20189547041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Ivy-Fit Striped Cotton Oxford Shirt",
+   "price": 155.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-striped-cotton-oxford-shirt-20189547041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189547041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "3XL",
+    "XXL",
+    "M",
+    "4XL",
+    "XL",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20189569074",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Plaid Check Flannel Shirt",
+   "price": 330.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-plaid-check-flannel-shirt-20189569074",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189569074?w=600",
+   "colors": [
+    "Dark Grey"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XS",
+    "4XL",
+    "S"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20185530061",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "James Geometric OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-james-geometric-ooohcotton-shirt-20185530061",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185530061?w=600",
+   "colors": [
+    "Beige/Neutral"
+   ],
+   "material": [
+    "cotton",
+    "elastane"
+   ],
+   "material_text": "92% double mercerized cotton, 8% spandex",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "L",
+    "3XL"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20185534047",
+   "store": "Harry Rosen",
+   "brand": "Bugatchi",
+   "name": "Devon Plaid OoohCotton Shirt",
+   "price": 167.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/bugatchi-devon-plaid-ooohcotton-shirt-20185534047",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20185534047?w=600",
+   "colors": [
+    "Dark Blue"
+   ],
+   "material": [
+    "cotton",
+    "elastane"
+   ],
+   "material_text": "92% double mercerized cotton, 8% spandex",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XXL",
+    "3XL",
+    "M",
+    "S",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20191887046",
+   "store": "Harry Rosen",
+   "brand": "Etro",
+   "name": "Paisley Stretch-Cotton Shirt",
+   "price": 370.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/etro-paisley-stretch-cotton-shirt-20191887046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191887046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": [
+    "cotton",
+    "elastane"
+   ],
+   "material_text": "97% cotton, 3% elastane",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "44",
+    "42",
+    "39",
+    "43",
+    "41"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "Harry Rosen:20197596009",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Striped Knit Oxford Shirt",
+   "price": 175.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-striped-knit-oxford-shirt-20197596009",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20197596009?w=600",
+   "colors": [
+    "Burgundy"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "XXL",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-01"
   },
   {
    "id": "SSENSE:19546031",
@@ -2133,256 +2475,6 @@
    "material_text": null,
    "category": null,
    "sizes_in_stock": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20189439040",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Solid Flannel Shirt",
-   "price": 220.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-solid-flannel-shirt-20189439040",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189439040?w=600",
-   "colors": [
-    "Dark Green"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "L",
-    "3XL",
-    "M",
-    "S",
-    "4XL",
-    "XL",
-    "XXL"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20189557046",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Stretch Denim Shirt",
-   "price": 246.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-stretch-denim-shirt-20189557046",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189557046?w=600",
-   "colors": [
-    "Mid Blue"
-   ],
-   "material": [
-    "cotton",
-    "elastane"
-   ],
-   "material_text": "98% cotton, 2% elastane",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XS",
-    "XL",
-    "S",
-    "L",
-    "M",
-    "XXL",
-    "3XL"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20189578066",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Houndstooth Check Flannel Shirt",
-   "price": 295.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-houndstooth-check-flannel-shirt-20189578066",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189578066?w=600",
-   "colors": [
-    "Light Brown"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "L",
-    "M",
-    "3XL",
-    "XS",
-    "4XL",
-    "XXL",
-    "S",
-    "XL"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20189547041",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Ivy-Fit Striped Cotton Oxford Shirt",
-   "price": 155.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-ivy-fit-striped-cotton-oxford-shirt-20189547041",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189547041?w=600",
-   "colors": [
-    "Light Blue"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "3XL",
-    "XXL",
-    "M",
-    "4XL",
-    "XL",
-    "S"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20189569074",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Plaid Check Flannel Shirt",
-   "price": 330.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-plaid-check-flannel-shirt-20189569074",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189569074?w=600",
-   "colors": [
-    "Dark Grey"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XS",
-    "4XL",
-    "S"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20185534047",
-   "store": "Harry Rosen",
-   "brand": "Bugatchi",
-   "name": "Devon Plaid OoohCotton Shirt",
-   "price": 167.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/bugatchi-devon-plaid-ooohcotton-shirt-20185534047",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20185534047?w=600",
-   "colors": [
-    "Dark Blue"
-   ],
-   "material": [
-    "cotton",
-    "elastane"
-   ],
-   "material_text": "92% double mercerized cotton, 8% spandex",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XXL",
-    "3XL",
-    "M",
-    "S",
-    "L"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20191887046",
-   "store": "Harry Rosen",
-   "brand": "Etro",
-   "name": "Paisley Stretch-Cotton Shirt",
-   "price": 370.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/etro-paisley-stretch-cotton-shirt-20191887046",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20191887046?w=600",
-   "colors": [
-    "Mid Blue"
-   ],
-   "material": [
-    "cotton",
-    "elastane"
-   ],
-   "material_text": "97% cotton, 3% elastane",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "44",
-    "42",
-    "39",
-    "43",
-    "41"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20185530061",
-   "store": "Harry Rosen",
-   "brand": "Bugatchi",
-   "name": "James Geometric OoohCotton Shirt",
-   "price": 167.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/bugatchi-james-geometric-ooohcotton-shirt-20185530061",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20185530061?w=600",
-   "colors": [
-    "Beige/Neutral"
-   ],
-   "material": [
-    "cotton",
-    "elastane"
-   ],
-   "material_text": "92% double mercerized cotton, 8% spandex",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "M",
-    "L",
-    "3XL"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "id": "Harry Rosen:20197596009",
-   "store": "Harry Rosen",
-   "brand": "Polo Ralph Lauren",
-   "name": "Striped Knit Oxford Shirt",
-   "price": 175.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-striped-knit-oxford-shirt-20197596009",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20197596009?w=600",
-   "colors": [
-    "Burgundy"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XL",
-    "XXL",
-    "M",
-    "L"
-   ],
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-31"
   },
