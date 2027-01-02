@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:39:41+00:00",
+ "updated": "2027-01-02T17:13:23+00:00",
  "stores": {
   "Kotn": {
    "ok": true,
@@ -16,6 +16,85 @@
  },
  "products": [
   {
+   "id": "Harry Rosen:20203214041",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Peached Poplin Shirt",
+   "price": 209.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203214041",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20203214041?w=600",
+   "colors": [
+    "Light Blue"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "M",
+    "XXL",
+    "L",
+    "S",
+    "XL",
+    "XS"
+   ],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "Harry Rosen:20191005075",
+   "store": "Harry Rosen",
+   "brand": "Represent",
+   "name": "Border Shirt",
+   "price": 166.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/represent-border-shirt-20191005075",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20191005075?w=600",
+   "colors": [
+    "Black"
+   ],
+   "material": [],
+   "material_text": null,
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "M",
+    "S",
+    "L"
+   ],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "Harry Rosen:20180825499",
+   "store": "Harry Rosen",
+   "brand": "BOSS",
+   "name": "Liam Striped Oxford Cotton Shirt ",
+   "price": 118.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/boss-liam-striped-oxford-cotton-shirt-20180825499",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20180825499?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "S",
+    "XXL",
+    "L",
+    "M"
+   ],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
    "id": "SSENSE:885427555",
    "store": "SSENSE",
    "brand": "Miu Miu",
@@ -30,7 +109,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:898061980",
@@ -49,7 +128,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:831131960",
@@ -68,7 +147,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:924634668",
@@ -85,7 +164,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20023892",
@@ -112,7 +191,7 @@
     "S"
    ],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15401818849648",
@@ -137,7 +216,7 @@
     "XL"
    ],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:176024551",
@@ -154,7 +233,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:77099098",
@@ -171,7 +250,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:365109634",
@@ -188,7 +267,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:152781432",
@@ -205,7 +284,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:128461845",
@@ -224,7 +303,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:495079437",
@@ -241,7 +320,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:44416442",
@@ -258,7 +337,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:947810547",
@@ -275,7 +354,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:734099568",
@@ -292,7 +371,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:224320999",
@@ -309,7 +388,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:559961229",
@@ -326,7 +405,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206675775856",
@@ -351,7 +430,7 @@
     "XL"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206670958960",
@@ -373,7 +452,7 @@
     "L"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222347694448",
@@ -398,7 +477,7 @@
     "XL"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:755532123",
@@ -415,7 +494,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:980242456",
@@ -432,7 +511,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:915825048",
@@ -449,7 +528,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:182973171",
@@ -466,7 +545,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20184733170",
@@ -493,7 +572,7 @@
     "M"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20191890047",
@@ -563,7 +642,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:644570236",
@@ -582,7 +661,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:869318573",
@@ -599,7 +678,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:771953176",
@@ -618,7 +697,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:604784073",
@@ -635,7 +714,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:969780136",
@@ -652,7 +731,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:810713542",
@@ -671,7 +750,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:196738072",
@@ -688,7 +767,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:626069509",
@@ -705,7 +784,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:281042864",
@@ -722,7 +801,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "SSENSE:460983432",
@@ -739,7 +818,7 @@
    "category": null,
    "sizes_in_stock": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20175105070",
@@ -766,35 +845,7 @@
     "L"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Harry Rosen:20203244047",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Peached Poplin Shirt",
-   "price": 280.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-peached-poplin-shirt-20203244047",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20203244047?w=600",
-   "colors": [
-    "Dark Blue"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XS",
-    "XXL",
-    "S",
-    "XL",
-    "L",
-    "M"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20200695038",
@@ -818,7 +869,7 @@
     "L"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20203209047",
@@ -847,7 +898,7 @@
     "XS"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20188799009",
@@ -873,7 +924,7 @@
     "44"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20193594067",
@@ -902,7 +953,7 @@
     "XL"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20193039075",
@@ -926,7 +977,7 @@
     "S"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20185541047",
@@ -1005,7 +1056,7 @@
     "XXL"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20193588047",
@@ -1032,7 +1083,7 @@
     "M"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15190019572080",
@@ -1057,7 +1108,7 @@
     "XL"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20175141041",
@@ -1084,7 +1135,7 @@
     "M"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20177730047",
@@ -1108,7 +1159,7 @@
     "M"
    ],
    "first_seen": "2026-12-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20193609075",
@@ -1194,6 +1245,31 @@
    }
   },
   {
+   "id": "Harry Rosen:20189487075",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Denim Western Shirt",
+   "price": 246.99,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-denim-western-shirt-20189487075",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189487075?w=600",
+   "colors": [
+    "Black"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XS",
+    "M"
+   ],
+   "first_seen": "2026-12-26",
+   "last_seen": "2027-01-02"
+  },
+  {
    "id": "Harry Rosen:20183968075",
    "store": "Harry Rosen",
    "brand": "Burberry",
@@ -1217,32 +1293,7 @@
     "M"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Harry Rosen:20189487075",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Denim Western Shirt",
-   "price": 246.99,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-denim-western-shirt-20189487075",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189487075?w=600",
-   "colors": [
-    "Black"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "S",
-    "XS",
-    "M"
-   ],
-   "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20180827180",
@@ -1269,7 +1320,7 @@
     "XL"
    ],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20185528046",
@@ -1412,7 +1463,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222331015536",
@@ -1436,7 +1487,7 @@
     "L"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206676529520",
@@ -1461,7 +1512,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222328525168",
@@ -1486,7 +1537,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15456372228464",
@@ -1511,7 +1562,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15456374292848",
@@ -1536,7 +1587,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15456373145968",
@@ -1561,7 +1612,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222345433456",
@@ -1586,7 +1637,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222300508528",
@@ -1611,7 +1662,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222299591024",
@@ -1633,7 +1684,7 @@
     "S"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222121169264",
@@ -1658,7 +1709,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206663946608",
@@ -1682,7 +1733,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206663913840",
@@ -1707,7 +1758,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15190002368880",
@@ -1734,7 +1785,7 @@
     "36"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15288189714800",
@@ -1758,7 +1809,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222301622640",
@@ -1782,7 +1833,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15222119760240",
@@ -1805,7 +1856,7 @@
     "M"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15253421130096",
@@ -1830,7 +1881,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15253988835696",
@@ -1855,7 +1906,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206674563440",
@@ -1880,7 +1931,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15190022127984",
@@ -1905,7 +1956,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206675841392",
@@ -1930,7 +1981,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206670991728",
@@ -1954,7 +2005,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206675153264",
@@ -1980,7 +2031,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:15206675186032",
@@ -2005,7 +2056,7 @@
     "XL"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20199368040",
@@ -2031,7 +2082,7 @@
     "S"
    ],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Kotn:14856230568304",
@@ -2185,7 +2236,7 @@
     "XXL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20189557046",
@@ -2215,7 +2266,7 @@
     "3XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20189578066",
@@ -2245,7 +2296,7 @@
     "XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20189547041",
@@ -2273,7 +2324,7 @@
     "S"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20189569074",
@@ -2298,7 +2349,7 @@
     "S"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20185530061",
@@ -2324,7 +2375,7 @@
     "3XL"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20185534047",
@@ -2352,7 +2403,63 @@
     "L"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "Harry Rosen:20197596009",
+   "store": "Harry Rosen",
+   "brand": "Polo Ralph Lauren",
+   "name": "Striped Knit Oxford Shirt",
+   "price": 175.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-striped-knit-oxford-shirt-20197596009",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20197596009?w=600",
+   "colors": [
+    "Burgundy"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "XL",
+    "XXL",
+    "M",
+    "L"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "Harry Rosen:20189561046",
+   "store": "Harry Rosen",
+   "brand": "Eton",
+   "name": "Casual-Fit Block Check Flannel Shirt",
+   "price": 330.0,
+   "currency": "CAD",
+   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-block-check-flannel-shirt-20189561046",
+   "image": "https://cdn.media.amplience.net/i/harryrosen/20189561046?w=600",
+   "colors": [
+    "Mid Blue"
+   ],
+   "material": [
+    "cotton"
+   ],
+   "material_text": "100% cotton",
+   "category": "Clothing > Casual Wear > Casual Shirts",
+   "sizes_in_stock": [
+    "S",
+    "XL",
+    "L",
+    "4XL",
+    "XXL",
+    "XS",
+    "3XL",
+    "M"
+   ],
+   "first_seen": "2026-12-24",
+   "last_seen": "2027-01-02"
   },
   {
    "id": "Harry Rosen:20191887046",
@@ -2378,32 +2485,6 @@
     "39",
     "43",
     "41"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "id": "Harry Rosen:20197596009",
-   "store": "Harry Rosen",
-   "brand": "Polo Ralph Lauren",
-   "name": "Striped Knit Oxford Shirt",
-   "price": 175.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/polo-ralph-lauren-striped-knit-oxford-shirt-20197596009",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20197596009?w=600",
-   "colors": [
-    "Burgundy"
-   ],
-   "material": [
-    "cotton"
-   ],
-   "material_text": "100% cotton",
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "XL",
-    "XXL",
-    "M",
-    "L"
    ],
    "first_seen": "2026-12-24",
    "last_seen": "2027-01-01"
@@ -2728,41 +2809,6 @@
     "reasons": [
      "Like your BDG flannel shirt",
      "Colour you wear (green)",
-     "Your size in stock (M, S)"
-    ]
-   }
-  },
-  {
-   "id": "Harry Rosen:20189561046",
-   "store": "Harry Rosen",
-   "brand": "Eton",
-   "name": "Casual-Fit Block Check Flannel Shirt",
-   "price": 330.0,
-   "currency": "CAD",
-   "url": "https://www.harryrosen.com/en/product/eton-casual-fit-block-check-flannel-shirt-20189561046",
-   "image": "https://cdn.media.amplience.net/i/harryrosen/20189561046?w=600",
-   "colors": [
-    "Mid Blue"
-   ],
-   "material": null,
-   "category": "Clothing > Casual Wear > Casual Shirts",
-   "sizes_in_stock": [
-    "S",
-    "XL",
-    "L",
-    "4XL",
-    "XXL",
-    "XS",
-    "3XL",
-    "M"
-   ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
-   "match": {
-    "score": 4,
-    "reasons": [
-     "Like your BDG flannel shirt",
-     "Colour you wear (blue)",
      "Your size in stock (M, S)"
     ]
    }
